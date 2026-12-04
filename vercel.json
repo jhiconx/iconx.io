@@ -6,5 +6,15 @@
     "api/admin-leads.js": {
       "maxDuration": 10
     }
-  }
+  },
+  "rewrites": [
+    {
+      "source": "/samplingforgood",
+      "destination": "https://sampling-for-good-marketplace.vercel.app/"
+    },
+    {
+      "source": "/samplingforgood/:path*",
+      "destination": "https://sampling-for-good-marketplace.vercel.app/:path*"
+    }
+  ]
 }
