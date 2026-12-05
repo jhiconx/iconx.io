@@ -7,6 +7,18 @@
       "maxDuration": 10
     }
   },
+  "redirects": [
+    {
+      "source": "/ambassador",
+      "destination": "https://sampling-for-good-marketplace.vercel.app/",
+      "permanent": true
+    },
+    {
+      "source": "/ambassador/",
+      "destination": "https://sampling-for-good-marketplace.vercel.app/",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/kraftproducts",
