@@ -9,6 +9,10 @@
   },
   "rewrites": [
     {
+      "source": "/kraftproducts",
+      "destination": "/kraftproducts/index.html"
+    },
+    {
       "source": "/samplingforgood",
       "destination": "https://sampling-for-good-marketplace.vercel.app/"
     },
