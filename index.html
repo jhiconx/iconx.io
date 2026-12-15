@@ -188,6 +188,26 @@
     .summary-grid{display:grid;grid-template-columns:170px 1fr;gap:8px 14px;font-size:.88rem}
     .summary-grid b{color:#565869}.summary-grid span{white-space:pre-wrap}
 
+
+    /* Real For Life: human-first campus activation feature */
+    .rfl-spotlight{display:grid;grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);overflow:hidden}
+    .rfl-media{position:relative;min-height:490px;background:#11223c;overflow:hidden}
+    .rfl-media img{height:100%;width:100%;object-fit:cover;object-position:50% 35%}
+    .rfl-media:after{content:"";position:absolute;inset:36% 0 0;background:linear-gradient(transparent,rgba(4,9,20,.78))}
+    .rfl-stamp{position:absolute;z-index:1;left:28px;right:28px;bottom:25px;font-size:.81rem;letter-spacing:.14em;text-transform:uppercase;font-weight:900;color:#d0ff85}
+    .rfl-content{padding:clamp(26px,4.2vw,57px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+    .rfl-content h2{font-size:clamp(2.65rem,5vw,4.7rem);line-height:1.01;letter-spacing:-.065em;margin:10px 0 17px}
+    .rfl-content h2 span{background:linear-gradient(90deg,#6bd8ff,#d195ff,#ef6dd5);background-clip:text;-webkit-background-clip:text;color:transparent}
+    .rfl-lead{font-size:clamp(1.12rem,1.9vw,1.42rem);line-height:1.37;color:#fff;font-weight:750;margin-bottom:18px}
+    .rfl-description{color:var(--muted);margin:0 0 25px}
+    .rfl-points{display:flex;gap:9px;flex-wrap:wrap;margin-bottom:26px}
+    .rfl-points span{border:1px solid rgba(154,206,240,.25);border-radius:99px;padding:7px 11px;font-size:.78rem;color:#d7eafd;background:rgba(255,255,255,.03)}
+    .rfl-actions{display:flex;gap:12px;flex-wrap:wrap}
+    .navlinks{gap:12px;font-size:.85rem}
+    @media(max-width:1200px){.navlinks,.nav-cta{display:none}.menu{display:block}.navlinks.open{display:flex;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:15px;padding:22px;background:#070d1a;border-bottom:1px solid var(--line)}}
+    @media(max-width:900px){.rfl-spotlight{grid-template-columns:1fr}.rfl-media{height:330px;min-height:0}.rfl-content{padding:30px}}
+    @media(max-width:540px){.rfl-media{height:250px}.rfl-content{padding:23px}.rfl-actions{width:100%}.rfl-actions .button{width:100%}}
+
     @media(max-width:980px){
       .navlinks,.nav-cta{display:none}.menu{display:block}
       .hero-grid,.activation-grid,.sampling-top,.gallery-grid,.genz-grid{grid-template-columns:1fr}
@@ -248,6 +268,7 @@
       <a href="#gen-z-loyalty">Gen Z Loyalty</a>
       <a href="#retail-activation">Retail Activation</a>
       <a href="#sampling">One4One Sampling</a>
+      <a href="#real-for-life">Real For Life</a>
       <a href="#process">How It Works</a>
       <a href="/rules/">Rules</a>
       <a href="#contact">Contact</a>
@@ -420,6 +441,29 @@
     </div>
   </section>
 
+
+  <section id="real-for-life" aria-labelledby="real-for-life-heading">
+    <div class="wrap">
+      <div class="rfl-spotlight glass">
+        <div class="rfl-media">
+          <img src="assets/ape-water-trio.jpg" alt="Friends sharing a beverage sample at a live event" loading="lazy" />
+          <div class="rfl-stamp">Real people. Real experiences.</div>
+        </div>
+        <div class="rfl-content">
+          <div class="eyebrow">Campus relationships • Sampling for Good</div>
+          <h2 id="real-for-life-heading">REAL<br><span>FOR LIFE.</span></h2>
+          <p class="rfl-lead">Four years on campus. A lifetime with your brand.</p>
+          <p class="rfl-description">The world is becoming increasingly artificial. College is still very real. Iconx.io gives brands a way to build relationships through genuine experiences, repeat activations, and measurable engagement across a student's academic journey.</p>
+          <div class="rfl-points"><span>The Human Advantage</span><span>The Four Year Effect</span><span>Real-world sampling</span></div>
+          <div class="rfl-actions">
+            <a class="button primary" href="/real-for-life/">Discover the Four Year Effect ↗</a>
+            <a class="button secondary open-contact" href="#contact">Launch a Campus Campaign</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section>
     <div class="wrap">
       <div class="section-head"><div class="eyebrow">Built for the ecosystem</div><h2>Solutions for every stakeholder</h2></div>
@@ -532,6 +576,7 @@
         <a href="#gen-z-loyalty">Gen Z Loyalty</a>
         <a href="#retail-activation">Retail Activation</a>
         <a href="#sampling">One4One Sampling</a>
+        <a href="/real-for-life/">Real For Life</a>
       </div>
       <div>
         <h4>Company</h4>

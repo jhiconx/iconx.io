@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Real For Life: four years on campus, a lifetime with your brand. Explore Iconx.io's human-first campus activation strategy, The Four Year Effect.">
+  <meta name="theme-color" content="#070c19">
+  <title>Real For Life | Iconx.io</title>
+  <link rel="icon" href="../assets/favicon.ico">
+  <!-- Google tag, matching the main Iconx.io website -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=GT-PHWFW6WP"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GT-PHWFW6WP');</script>
+  <style>
+    :root{--bg:#070c19;--panel:#0e1628;--stroke:rgba(170,198,252,.19);--ink:#f5f7ff;--muted:#b7c4da;--lime:#c4ff65;--cyan:#39d4ff;--pink:#ee70df;--max:1170px}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    img{display:block;max-width:100%}
+    button{font:inherit}
+    .container{width:min(calc(100% - 44px),var(--max));margin-inline:auto}
+    .skip{position:absolute;left:-9999px;top:10px;padding:10px;background:#fff;color:#111;z-index:200}
+    .skip:focus{left:10px}
+    .nav{position:relative;z-index:20;background:rgba(7,12,25,.94);border-bottom:1px solid var(--stroke)}
+    .nav-in{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{display:flex;align-items:center;gap:13px;min-width:0}
+    .brand img{width:46px;height:46px;border-radius:13px;object-fit:cover}
+    .brand strong{font-weight:850;font-size:1.27rem;display:block;line-height:1.12}
+    .brand small{display:block;color:var(--muted);font-size:.73rem;margin-top:3px}
+    .links{display:flex;align-items:center;gap:26px;font-size:.86rem;font-weight:700}
+    .links a:hover{color:var(--lime)}
+    .menu-toggle{display:none;border:1px solid var(--stroke);border-radius:11px;background:#121e30;color:white;padding:8px 12px;cursor:pointer}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border-radius:10px;border:1px solid transparent;font-weight:820;font-size:.94rem;transition:transform .2s,background .2s}
+    .btn:hover{transform:translateY(-2px)}
+    .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+    .btn.lime{background:var(--lime);color:#111d1d}
+    .btn.outline{border-color:rgba(195,226,255,.48);color:white;background:rgba(9,17,35,.3)}
+    .eyebrow{text-transform:uppercase;letter-spacing:.19em;color:var(--lime);font-weight:800;font-size:.72rem}
+    .hero{position:relative;background:radial-gradient(circle at 17% 15%,rgba(65,113,226,.18),transparent 38%),radial-gradient(circle at 87% 80%,rgba(238,112,223,.12),transparent 34%)}
+    .hero-grid{padding:84px 0 90px;min-height:660px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:7%;align-items:center}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-size:clamp(3.5rem,6.6vw,7.6rem);line-height:.99;letter-spacing:-.07em;margin:17px 0 24px;font-weight:920}
+    .gradient{background:linear-gradient(90deg,var(--cyan),#ae9cff,var(--pink));color:transparent;background-clip:text;-webkit-background-clip:text}
+    .lead{font-size:clamp(1.15rem,2vw,1.53rem);line-height:1.45;color:#edf4ff;max-width:590px;margin-bottom:20px}
+    .body-copy{color:var(--muted);font-size:1.02rem;max-width:630px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
+    .hero-photo{position:relative;border-radius:25px;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(255,255,255,.24);background:#172035;box-shadow:0 25px 95px rgba(0,0,0,.46)}
+    .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 23%}
+    .hero-photo:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(7,12,25,.84))}
+    .hero-overlay{position:absolute;bottom:22px;left:24px;right:24px;z-index:1}
+    .hero-overlay b{font-size:1.2rem;display:block}
+    .hero-overlay span{color:#e5edfa;font-size:.84rem}
+    .strip{background:#c4ff65;color:#111a17;padding:22px 0}
+    .strip-in{display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;font-size:clamp(.9rem,1.6vw,1.2rem);font-weight:850}
+    .strip span{opacity:.52}
+    .section{padding:100px 0}
+    .section.alt{background:#0a1121;border-block:1px solid rgba(255,255,255,.05)}
+    .section-head{max-width:800px;margin-bottom:40px}
+    h2{font-size:clamp(2.15rem,4.4vw,4.55rem);line-height:1.05;letter-spacing:-.055em;margin:10px 0 18px}
+    .section-head p{font-size:1.06rem;color:var(--muted)}
+    .story-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:stretch}
+    .quote-panel,.story-panel,.feature-card,.stat-card{border:1px solid var(--stroke);background:linear-gradient(145deg,#111e35,#0b1427);border-radius:20px}
+    .story-panel{padding:40px}
+    .story-panel p{font-size:1.03rem;color:var(--muted)}
+    .story-panel strong{color:white}
+    .quote-panel{padding:38px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 100% 0,rgba(57,212,255,.23),transparent 45%),#111e35}
+    .quote-panel .quotation{font-size:clamp(1.5rem,2.5vw,2.4rem);line-height:1.2;letter-spacing:-.045em;font-weight:850}
+    .quote-panel .mini{font-size:.83rem;color:var(--lime);font-weight:900;margin-top:35px}
+    .timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+    .feature-card{padding:24px;min-height:180px}
+    .feature-card .number{font-size:.82rem;color:var(--lime);font-weight:900;margin-bottom:22px}
+    .feature-card h3{font-size:1.27rem;margin-bottom:7px;letter-spacing:-.03em}
+    .feature-card p{font-size:.92rem;color:var(--muted);margin:0}
+    .economics-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
+    .stat-card{padding:34px}
+    .stat-big{font-size:clamp(3rem,6vw,5.4rem);line-height:1;letter-spacing:-.08em;font-weight:910;color:var(--lime);margin:16px 0}
+    .stat-card p{color:var(--muted);margin-bottom:0}
+    .stat-card h3{margin-bottom:4px}
+    .fineprint{color:#90a1be;font-size:.78rem;margin-top:15px}
+    .ad-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .ad{border:1px solid var(--stroke);border-radius:18px;padding:31px;background:#101a2e}
+    .ad small{display:block;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--cyan);margin-bottom:23px}
+    .ad h3{font-size:clamp(1.5rem,3vw,2.35rem);letter-spacing:-.05em;line-height:1.14;margin-bottom:14px}
+    .ad p{margin:0;color:var(--muted);font-size:.96rem}
+    .mantra{background:linear-gradient(110deg,rgba(21,111,184,.35),rgba(192,72,210,.23));border:1px solid var(--stroke);border-radius:24px;text-align:center;padding:65px 30px}
+    .mantra h2{margin-top:15px;font-size:clamp(2.3rem,5vw,5.1rem)}
+    .mantra p{color:#d6e7ff;max-width:680px;margin:0 auto 24px;font-size:1.15rem}
+    .footer{border-top:1px solid var(--stroke);padding:35px 0;color:var(--muted);font-size:.86rem}
+    .footer-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+    .footer-links{display:flex;gap:20px;flex-wrap:wrap}
+    .footer a:hover{color:white}
+    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px;padding-top:65px}.hero-photo{max-width:550px;aspect-ratio:4/3}.story-grid{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.links{gap:14px}}
+    @media(max-width:650px){.container{width:min(calc(100% - 30px),var(--max))}.nav-in{min-height:69px}.brand small{font-size:.65rem}.nav .links{display:none;position:absolute;top:69px;left:0;right:0;background:#0a1120;padding:18px 20px;border-bottom:1px solid var(--stroke);flex-direction:column;align-items:stretch;gap:15px}.nav .links.open{display:flex}.menu-toggle{display:inline-flex}.hero-grid{padding:48px 0 56px;min-height:0}h1{font-size:clamp(3.4rem,14vw,5.4rem)}.hero-photo{aspect-ratio:4/3}.section{padding:66px 0}.story-panel,.quote-panel{padding:25px}.timeline,.economics-grid,.ad-grid{grid-template-columns:1fr}.feature-card{min-height:0}.strip-in{gap:12px}.strip span{display:none}.hero-actions .btn{width:100%}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+  </style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav"><div class="container nav-in">
+  <a class="brand" href="/" aria-label="Return to Iconx.io home">
+    <img src="https://static.wixstatic.com/media/acbdc3_0605cc00ba7243b480131256feb146c8~mv2.png" alt="">
+    <span><strong>Iconx.io</strong><small>A registered GFT Rewards Agency</small></span>
+  </a>
+  <nav class="links" id="page-nav" aria-label="Page navigation">
+    <a href="#story">The Idea</a><a href="#four-year-effect">Four Year Effect</a><a href="#economics">The Economics</a><a href="#creative">Campaign Creative</a><a href="/#contact">Contact</a>
+  </nav>
+  <button class="menu-toggle" aria-label="Toggle menu" aria-controls="page-nav" aria-expanded="false" type="button" id="menu">☰</button>
+</div></header>
+<main id="main">
+  <section class="hero" aria-labelledby="hero-heading"><div class="container hero-grid">
+    <div>
+      <div class="eyebrow">Iconx.io × Campus brand relationships</div>
+      <h1 id="hero-heading">REAL<br><span class="gradient">FOR LIFE.</span></h1>
+      <p class="lead"><strong>Four years on campus. A lifetime with your brand.</strong></p>
+      <p class="body-copy">The world is becoming increasingly artificial. College is still very real. Meet the people behind the impressions through memorable product experiences, campus communities, and opportunities to engage again and again.</p>
+      <div class="hero-actions">
+        <a class="btn lime" href="#four-year-effect">Discover the Four Year Effect <span aria-hidden="true">↗</span></a>
+        <a class="btn outline" href="/#contact">Launch a Campus Campaign</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <img src="../assets/campus-can.jpg" alt="Student holding a beverage sample at a campus activation">
+      <div class="hero-overlay"><b>Real people. Real experiences.</b><span>Product discovery becomes part of the moment.</span></div>
+    </div>
+  </div></section>
+  <div class="strip"><div class="container strip-in">REAL PEOPLE <span>✳</span> REAL EXPERIENCES <span>✳</span> REAL FOR LIFE</div></div>
+  <section id="story" class="section"><div class="container">
+    <div class="section-head"><div class="eyebrow">The Human Advantage</div><h2>Technology can measure the moment. <span class="gradient">People make it matter.</span></h2><p>AI can generate images. Algorithms can deliver impressions. But the moments that shape campus life happen between real people.</p></div>
+    <div class="story-grid">
+      <div class="story-panel">
+        <p>First roommates. First tailgates. Chapter meetings, apartments, road trips and graduation nights. These are the experiences students share and remember.</p>
+        <p>A brand can be introduced during freshman orientation, return at a sophomore gathering, show up in a junior-year apartment, and take part in senior-year traditions.</p>
+        <p><strong>What begins as a sample can become a habit. What becomes a habit can become a preference. And a preference can grow into a lasting relationship.</strong></p>
+        <p>Iconx.io brings real-world activations together with permission-based follow-up and measurement, helping brands invest in relationships instead of isolated impressions.</p>
+      </div>
+      <aside class="quote-panel" aria-label="Campaign promise"><div class="quotation">“You have four years to become part of the rest of their lives.”</div><div class="mini">MAKE EVERY ONE COUNT.</div></aside>
+    </div>
+  </div></section>
+  <section id="four-year-effect" class="section alt"><div class="container">
+    <div class="section-head"><div class="eyebrow">The Four Year Effect</div><h2>Acquire early. Engage often. <span class="gradient">Grow together.</span></h2><p>A campus relationship isn't a single activation. Each academic year opens another opportunity to earn familiarity, preference and advocacy.</p></div>
+    <div class="timeline">
+      <article class="feature-card"><div class="number">01 / Freshman</div><h3>Discover</h3><p>Introduce the brand in a student's first wave of independent choices.</p></article>
+      <article class="feature-card"><div class="number">02 / Sophomore</div><h3>Repeat</h3><p>Show up as friendships, traditions and routines take shape.</p></article>
+      <article class="feature-card"><div class="number">03 / Junior</div><h3>Convert</h3><p>Connect repeated trial with everyday purchasing behavior.</p></article>
+      <article class="feature-card"><div class="number">04 / Senior</div><h3>Advocate</h3><p>Give students new reasons to share and choose the brand.</p></article>
+      <article class="feature-card"><div class="number">05 / Postgraduate</div><h3>Continue</h3><p>Build on earned familiarity as alumni enter work and home life.</p></article>
+      <article class="feature-card"><div class="number">06 / Alumni</div><h3>Reconnect</h3><p>Participate in traditions, reunions and lasting memories.</p></article>
+    </div>
+  </div></section>
+  <section id="economics" class="section"><div class="container">
+    <div class="section-head"><div class="eyebrow">Beyond cost per sample</div><h2>Stop measuring just a moment. <span class="gradient">Measure the relationship.</span></h2><p>Acquisition cost matters. So do frequency, repeat trials, conversion, retention, lifetime value and advocacy.</p></div>
+    <div class="economics-grid">
+      <article class="stat-card"><h3>Illustrative engagement opportunities</h3><div class="stat-big">36</div><p>Four academic years × nine active months × one brand activation per month.</p></article>
+      <article class="stat-card"><h3>Illustrative four-year activation investment</h3><div class="stat-big">$27</div><p>36 activations × $0.75 per activation, before product, logistics, staffing and other campaign costs.</p></article>
+    </div>
+    <p class="fineprint">Illustrative assumptions only — not forecasts or guaranteed participation, purchase conversion, loyalty or lifetime value. Actual costs and outcomes vary by campaign and must be measured.</p>
+  </div></section>
+  <section id="creative" class="section alt"><div class="container">
+    <div class="section-head"><div class="eyebrow">The Original Social Network</div><h2>Some impressions last seconds. <span class="gradient">Others stay with you.</span></h2><p>Creative territories for campaigns built around genuine student experiences.</p></div>
+    <div class="ad-grid">
+      <article class="ad"><small>01 / The Bot</small><h3>A bot will never remember its first tailgate.</h3><p>A student might remember yours for the rest of their life.</p></article>
+      <article class="ad"><small>02 / The Impression</small><h3>Some impressions last three seconds. Others last forty years.</h3><p>Become part of the experiences they'll remember.</p></article>
+      <article class="ad"><small>03 / The Social Network</small><h3>The original social network had a front porch.</h3><p>Before likes and shares, there were friends, roommates and traditions.</p></article>
+      <article class="ad"><small>04 / Graduation</small><h3>Your relationship shouldn't graduate when they do.</h3><p>Give people reasons to choose the brand in their next chapter.</p></article>
+    </div>
+  </div></section>
+  <section class="section"><div class="container"><div class="mantra">
+    <div class="eyebrow">Iconx.io × Sampling for Good × GFT Rewards</div>
+    <h2>REAL <span class="gradient">FOR LIFE.</span></h2>
+    <p>Sampling creates the introduction. Rewards encourage repetition. Measurement helps prove performance. Real relationships create the opportunity for enduring brand preference.</p>
+    <a class="btn lime" href="/#contact">Start a Campus Conversation <span aria-hidden="true">↗</span></a>
+    <p class="fineprint" style="margin-top:24px;margin-bottom:0">Real For Life and the Four Year Effect are campaign concepts. Trademark status has not been verified.</p>
+  </div></div></section>
+</main>
+<footer class="footer"><div class="container footer-in"><span>© <span id="year">2026</span> Iconx.io. Real people. Real experiences.</span><div class="footer-links"><a href="/">Home</a><a href="/#sampling">Sampling</a><a href="/rules/">Rules</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></div></div></footer>
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  const menu=document.getElementById('menu');const links=document.getElementById('page-nav');
+  menu.addEventListener('click',()=>{let open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+</script>
+</body>
+</html>
