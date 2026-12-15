@@ -138,7 +138,8 @@
     .chili-wordmark{width:min(82%,340px);height:auto;object-fit:contain;filter:drop-shadow(0 18px 38px rgba(0,0,0,.48))}
     .chili-fallback{position:relative;width:min(72%,270px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#d2382d,#ff3b30 54%,#10c8ff);font-weight:1000;font-size:4.4rem;color:white;box-shadow:0 24px 70px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.24)}
     .chili-caption{position:relative;margin-top:4px;color:#e9f7ff;font-weight:900;letter-spacing:.02em}
-    .local-grocery-art{width:min(100%,520px);border-radius:20px;border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 70px rgba(0,0,0,.44);background:#fff;margin-top:10px}
+    .retail-power-of-local{margin-top:32px;padding:clamp(16px,3vw,32px);display:flex;justify-content:center;align-items:center}
+    .retail-power-of-local .local-grocery-art{display:block;width:min(100%,960px);height:auto;object-fit:contain;border-radius:18px;border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 70px rgba(0,0,0,.28);background:#fff}
     .genz-copy h2{font-size:clamp(2.25rem,4.8vw,4rem);line-height:1.02;letter-spacing:-.05em;margin:10px 0 18px}
     .genz-copy p{color:var(--muted);font-size:1.02rem}
     .genz-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
@@ -401,7 +402,6 @@
               <img class="chili-wordmark" src="/assets/chi-logo-text.png" alt="Chili logo text" onerror="this.style.display='none';document.getElementById('chiliFallback').style.display='grid';" />
               <div class="chili-fallback" id="chiliFallback" style="display:none">CHI</div>
               <div class="chili-caption">Chili Coin (CHI)</div>
-              <img class="local-grocery-art" src="/assets/power-of-local-grocery.png" alt="The Battle for the US Grocery Market: The Power of Local" />
             </div>
           </div>
           <div class="genz-copy">
@@ -461,6 +461,11 @@
             <img src="/assets/offer-unlock.png" alt="Reward redemption screen" />
           </div>
         </div>
+      </div>
+    </div>
+    <div class="wrap">
+      <div class="retail-power-of-local glass">
+        <img class="local-grocery-art" src="/assets/power-of-local-grocery.png" alt="The Battle for the US Grocery Market: The Power of Local" loading="lazy" />
       </div>
     </div>
   </section>
