@@ -6,7 +6,7 @@
   <meta name="description" content="Real For Life: four years on campus, a lifetime with your brand. Explore Iconx.io's human-first campus activation strategy, The Four Year Effect.">
   <meta name="theme-color" content="#070c19">
   <title>Real For Life | Iconx.io</title>
-  <link rel="icon" href="../assets/favicon.ico">
+  <link rel="icon" href="/assets/favicon.ico">
   <!-- Google tag, matching the main Iconx.io website -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=GT-PHWFW6WP"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GT-PHWFW6WP');</script>
@@ -96,9 +96,40 @@
     @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px;padding-top:65px}.hero-photo{max-width:550px;aspect-ratio:4/3}.story-grid{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.links{gap:14px}}
     @media(max-width:650px){.container{width:min(calc(100% - 30px),var(--max))}.nav-in{min-height:69px}.brand small{font-size:.65rem}.nav .links{display:none;position:absolute;top:69px;left:0;right:0;background:#0a1120;padding:18px 20px;border-bottom:1px solid var(--stroke);flex-direction:column;align-items:stretch;gap:15px}.nav .links.open{display:flex}.menu-toggle{display:inline-flex}.hero-grid{padding:48px 0 56px;min-height:0}h1{font-size:clamp(3.4rem,14vw,5.4rem)}.hero-photo{aspect-ratio:4/3}.section{padding:66px 0}.story-panel,.quote-panel{padding:25px}.timeline,.economics-grid,.ad-grid{grid-template-columns:1fr}.feature-card{min-height:0}.strip-in{gap:12px}.strip span{display:none}.hero-actions .btn{width:100%}}
     @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+    /* Two-way navigation: Real For Life ↔ Launch a Campaign */
+    .nav .links{gap:17px;font-size:.82rem}
+    .nav .links .nav-launch{display:inline-flex;align-items:center;justify-content:center;border-radius:10px;background:#c4ff65;color:#09151e;font-weight:850;line-height:1.2;padding:11px 14px;white-space:nowrap}
+    .nav .links .nav-launch:hover{background:#daff9e;color:#081423}
+    html{scroll-padding-top:88px}
+    @media(max-width:1190px){
+      .nav .links{display:none;position:absolute;top:100%;left:0;right:0;z-index:40;background:#0a1120;padding:19px 22px;border-bottom:1px solid var(--stroke);flex-direction:column;align-items:stretch;gap:16px}
+      .nav .links.open{display:flex}
+      .menu-toggle{display:inline-flex}
+    }
+    @media(max-width:650px){.nav .links{top:100%}.nav .links .nav-launch{align-self:flex-start}}
   </style>
+  <link rel="canonical" href="https://iconx.io/">
+  <link rel="stylesheet" href="/assets/campus-reach.css">
+  <!-- Nextdoor Pixel Code -->
+  <script type='text/javascript'>
+    !function(e,n){var t,p;e.ndp||((t=e.ndp=function(){
+    t.handleRequest?t.handleRequest.apply(t,arguments):t.queue.push(arguments)
+    }).queue=[],t.v=1,(p=n.createElement(e="script")).async=!0,
+    p.src="https://ads.nextdoor.com/public/pixel/ndp.js?id=30385738-a5b3-4a07-8ad5-40ffe59e7d29",
+    (n=n.getElementsByTagName(e)[0]).parentNode.insertBefore(p,n))
+    }(window,document);
+
+    ndp('init','30385738-a5b3-4a07-8ad5-40ffe59e7d29', {});
+    ndp('track','PAGE_VIEW');
+  </script>
+  <!-- End Nextdoor Pixel Code -->
 </head>
 <body>
+  <noscript>
+    <img height="1" width="1" style="display:none"
+       src="https://flask.nextdoor.com/pixel?pid=30385738-a5b3-4a07-8ad5-40ffe59e7d29&ev=PAGE_VIEW&noscript=1" alt="" />
+  </noscript>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="container nav-in">
   <a class="brand" href="/" aria-label="Return to Iconx.io home">
@@ -106,7 +137,7 @@
     <span><strong>Iconx.io</strong><small>A registered GFT Rewards Agency</small></span>
   </a>
   <nav class="links" id="page-nav" aria-label="Page navigation">
-    <a href="#story">The Idea</a><a href="#four-year-effect">Four Year Effect</a><a href="#economics">The Economics</a><a href="#creative">The Brand Bot Wars</a><a href="/#contact">Contact</a>
+    <a href="#story">The Idea</a><a href="#four-year-effect">Four Year Effect</a><a href="#economics">The Economics</a><a href="#campus-reach">Campus Reach</a><a href="#creative">The Brand Bot Wars</a><a class="nav-launch" href="/launch-a-campaign/">Launch a Campaign ↗</a>
   </nav>
   <button class="menu-toggle" aria-label="Toggle menu" aria-controls="page-nav" aria-expanded="false" type="button" id="menu">☰</button>
 </div></header>
@@ -119,14 +150,82 @@
       <p class="body-copy">The world is becoming increasingly artificial. College is still very real. Meet the people behind the impressions through memorable product experiences, campus communities, and opportunities to engage again and again.</p>
       <div class="hero-actions">
         <a class="btn lime" href="#four-year-effect">Discover the Four Year Effect <span aria-hidden="true">↗</span></a>
-        <a class="btn outline" href="/#contact">Launch a Campus Campaign</a>
+        <a class="btn outline" href="/launch-a-campaign/">Launch a Campaign</a>
       </div>
     </div>
     <div class="hero-photo">
-      <img src="../assets/campus-can.jpg" alt="Student holding a beverage sample at a campus activation">
+      <img src="/assets/campus-can.jpg" alt="Student holding a beverage sample at a campus activation">
       <div class="hero-overlay"><b>Real people. Real experiences.</b><span>Product discovery becomes part of the moment.</span></div>
     </div>
   </div></section>
+  <!-- Campus network footprint: 86 campuses documented in Dec 10 listings + SMU addition -->
+  <section id="campus-reach" aria-labelledby="campus-reach-heading">
+    <div class="container">
+      <div class="reach-header">
+        <div class="reach-header-copy">
+          <div class="eyebrow">University + chapter distribution</div>
+          <h2 id="campus-reach-heading">Our current <em>campus reach.</em></h2>
+          <p>Real people, real communities and a national network of campus chapters. Explore the places where brands can build meaningful student relationships through sampling and activation.</p>
+        </div>
+        <div class="reach-source"><i aria-hidden="true"></i>Network snapshot · December 10, 2026 + 2 additions</div>
+      </div>
+
+      <div class="reach-stats" aria-label="Campus network figures">
+        <div class="reach-stat"><b>87</b><span>Campuses mapped</span></div>
+        <div class="reach-stat"><b>119</b><span>Chapter listings</span></div>
+        <div class="reach-stat"><b>66</b><span>Campuses with active subscriptions</span></div>
+        <div class="reach-stat"><b>89</b><span>Active chapter subscriptions</span></div>
+      </div>
+
+      <div class="reach-stage">
+        <div class="reach-toolbar">
+          <div class="reach-filters" aria-label="Campus display filters">
+            <button type="button" class="reach-filter" data-filter="all" aria-pressed="true">All campuses · 87</button>
+            <button type="button" class="reach-filter" data-filter="active" aria-pressed="false">Active subscriptions · 66</button>
+            <button type="button" class="reach-filter" data-filter="added" aria-pressed="false">Kappa Sigma additions · 2</button>
+          </div>
+          <label class="reach-search">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="reach-search" type="search" placeholder="Find a university" aria-label="Find a university or fraternity">
+          </label>
+        </div>
+
+        <div class="reach-grid">
+          <div class="reach-map-column">
+            <div class="reach-map-viewport" tabindex="0" aria-label="Interactive campus network map. Scroll horizontally on small screens.">
+              <div class="reach-map-stage">
+                <svg id="reach-svg" class="reach-map-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 585" aria-label="Interactive map of campus network locations" role="group">
+                  <image href="/assets/us-campus-map.svg" x="0" y="0" width="980" height="585" preserveAspectRatio="none"/>
+                  <g id="reach-pins" aria-label="Campus pins"></g>
+                </svg>
+                <div class="reach-map-label"><span class="reach-pulse"></span><span id="reach-visible-count">87 campuses shown</span></div>
+                <div class="reach-map-tooltip" id="reach-tooltip" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="reach-zoom" aria-label="Map zoom controls">
+              <button type="button" id="reach-zoom-in" aria-label="Zoom in">+</button>
+              <button type="button" id="reach-zoom-out" aria-label="Zoom out">−</button>
+              <button type="button" id="reach-zoom-reset" aria-label="Reset map view" title="Reset zoom" style="font-size:.79rem">↺</button>
+            </div>
+          </div>
+          <aside class="reach-aside" id="reach-details" aria-live="polite">
+            <div class="reach-aside-kicker">Campus network / Selected</div>
+            <h3>University of Arizona</h3>
+            <p>Select a numbered marker or search for a campus to explore its chapter listings.</p>
+          </aside>
+        </div>
+
+        <div class="reach-foot">
+          <div class="reach-legend">
+            <span><i>1</i> Numbered campus marker = listed chapter count</span>
+            <span><i class="new">1</i> Highlighted = Kappa Sigma addition</span>
+          </div>
+          <small>Campus and chapter figures are based on the supplied December 10, 2026 network report, plus Kappa Sigma at the University of Arizona and SMU. The two additions are not counted as verified active subscriptions. Campus coordinates are approximate, not individual chapter addresses; one listed campus is in Ottawa, Canada.</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <div class="strip"><div class="container strip-in">REAL PEOPLE <span>✳</span> REAL EXPERIENCES <span>✳</span> REAL FOR LIFE</div></div>
   <section id="story" class="section"><div class="container">
     <div class="section-head"><div class="eyebrow">The Human Advantage</div><h2>Technology can measure the moment. <span class="gradient">People make it matter.</span></h2><p>AI can generate images. Algorithms can deliver impressions. But the moments that shape campus life happen between real people.</p></div>
@@ -171,16 +270,18 @@
     <div class="eyebrow">Iconx.io × Sampling for Good × GFT Rewards</div>
     <h2>REAL <span class="gradient">FOR LIFE.</span></h2>
     <p>Sampling creates the introduction. Rewards encourage repetition. Measurement helps prove performance. Real relationships create the opportunity for enduring brand preference.</p>
-    <a class="btn lime" href="/#contact">Start a Campus Conversation <span aria-hidden="true">↗</span></a>
+    <a class="btn lime" href="/launch-a-campaign/">Launch a Campaign <span aria-hidden="true">↗</span></a>
     <p class="fineprint" style="margin-top:24px;margin-bottom:0">Real For Life and the Four Year Effect are campaign concepts. Trademark status has not been verified.</p>
   </div></div></section>
 </main>
-<footer class="footer"><div class="container footer-in"><span>© <span id="year">2026</span> Iconx.io. Real people. Real experiences.</span><div class="footer-links"><a href="/">Home</a><a href="/#sampling">Sampling</a><a href="/rules/">Rules</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></div></div></footer>
+<footer class="footer"><div class="container footer-in"><span>© <span id="year">2026</span> Iconx.io. Real people. Real experiences.</span><div class="footer-links"><a href="/">Real For Life</a><a href="/launch-a-campaign/">Launch a Campaign</a><a href="/launch-a-campaign/#sampling">Sampling</a><a href="/rules/">Rules</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></div></div></footer>
 <script>
   document.getElementById('year').textContent=new Date().getFullYear();
   const menu=document.getElementById('menu');const links=document.getElementById('page-nav');
   menu.addEventListener('click',()=>{let open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
   links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
 </script>
+<script defer src="/assets/campus-reach-data.js"></script>
+<script defer src="/assets/campus-reach.js"></script>
 </body>
 </html>
