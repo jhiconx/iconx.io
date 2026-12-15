@@ -250,6 +250,7 @@
     ndp('track','PAGE_VIEW');
   </script>
   <!-- End Nextdoor Pixel Code -->
+  <link rel="stylesheet" href="/assets/campus-reach.css">
 </head>
 <body>
   <noscript>
@@ -300,6 +301,75 @@
         <img class="hero-logo" src="https://static.wixstatic.com/media/acbdc3_0605cc00ba7243b480131256feb146c8~mv2.png" alt="Iconx.io colorful X logo">
         <h2>Iconx.io</h2>
         <p>A registered GFT Rewards Agency</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Campus network footprint: 86 campuses documented in Dec 10 listings + SMU addition -->
+  <section id="campus-reach" aria-labelledby="campus-reach-heading">
+    <div class="wrap">
+      <div class="reach-header">
+        <div class="reach-header-copy">
+          <div class="eyebrow">University + chapter distribution</div>
+          <h2 id="campus-reach-heading">Our current <em>campus reach.</em></h2>
+          <p>Real people, real communities and a national network of campus chapters. Explore the places where brands can build meaningful student relationships through sampling and activation.</p>
+        </div>
+        <div class="reach-source"><i aria-hidden="true"></i>Network snapshot · December 10, 2026 + 2 additions</div>
+      </div>
+
+      <div class="reach-stats" aria-label="Campus network figures">
+        <div class="reach-stat"><b>87</b><span>Campuses mapped</span></div>
+        <div class="reach-stat"><b>119</b><span>Chapter listings</span></div>
+        <div class="reach-stat"><b>66</b><span>Campuses with active subscriptions</span></div>
+        <div class="reach-stat"><b>89</b><span>Active chapter subscriptions</span></div>
+      </div>
+
+      <div class="reach-stage">
+        <div class="reach-toolbar">
+          <div class="reach-filters" aria-label="Campus display filters">
+            <button type="button" class="reach-filter" data-filter="all" aria-pressed="true">All campuses · 87</button>
+            <button type="button" class="reach-filter" data-filter="active" aria-pressed="false">Active subscriptions · 66</button>
+            <button type="button" class="reach-filter" data-filter="added" aria-pressed="false">Kappa Sigma additions · 2</button>
+          </div>
+          <label class="reach-search">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
+            <input id="reach-search" type="search" placeholder="Find a university" aria-label="Find a university or fraternity">
+          </label>
+        </div>
+
+        <div class="reach-grid">
+          <div class="reach-map-column">
+            <div class="reach-map-viewport" tabindex="0" aria-label="Interactive campus network map. Scroll horizontally on small screens.">
+              <div class="reach-map-stage">
+                <svg id="reach-svg" class="reach-map-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 585" aria-label="Interactive map of campus network locations" role="group">
+                  <image href="/assets/us-campus-map.svg" x="0" y="0" width="980" height="585" preserveAspectRatio="none"/>
+                  <g id="reach-pins" aria-label="Campus pins"></g>
+                </svg>
+                <div class="reach-map-label"><span class="reach-pulse"></span><span id="reach-visible-count">87 campuses shown</span></div>
+                <div class="reach-map-tooltip" id="reach-tooltip" aria-hidden="true"></div>
+              </div>
+            </div>
+            <div class="reach-zoom" aria-label="Map zoom controls">
+              <button type="button" id="reach-zoom-in" aria-label="Zoom in">+</button>
+              <button type="button" id="reach-zoom-out" aria-label="Zoom out">−</button>
+              <button type="button" id="reach-zoom-reset" aria-label="Reset map view" title="Reset zoom" style="font-size:.79rem">↺</button>
+            </div>
+          </div>
+          <aside class="reach-aside" id="reach-details" aria-live="polite">
+            <div class="reach-aside-kicker">Campus network / Selected</div>
+            <h3>University of Arizona</h3>
+            <p>Select a numbered marker or search for a campus to explore its chapter listings.</p>
+          </aside>
+        </div>
+
+        <div class="reach-foot">
+          <div class="reach-legend">
+            <span><i>1</i> Numbered campus marker = listed chapter count</span>
+            <span><i class="new">1</i> Highlighted = Kappa Sigma addition</span>
+          </div>
+          <small>Campus and chapter figures are based on the supplied December 10, 2026 network report, plus Kappa Sigma at the University of Arizona and SMU. The two additions are not counted as verified active subscriptions. Campus coordinates are approximate, not individual chapter addresses; one listed campus is in Ottawa, Canada.</small>
+        </div>
       </div>
     </div>
   </section>
@@ -898,5 +968,7 @@ form.addEventListener('submit', async event => {
   }
 });
 </script>
+<script defer src="/assets/campus-reach-data.js"></script>
+<script defer src="/assets/campus-reach.js"></script>
 </body>
 </html>

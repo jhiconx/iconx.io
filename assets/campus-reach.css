@@ -1,0 +1,79 @@
+/* Iconx.io Campus Network Reach · responsive, self-contained map */
+#campus-reach{padding:84px 0 90px;position:relative;background:radial-gradient(ellipse at 72% 12%,rgba(101,70,234,.16),transparent 41%),linear-gradient(180deg,#080f20 0%,#070c19 100%);border-top:1px solid rgba(110,137,195,.16);overflow:hidden}
+#campus-reach .reach-header{display:flex;align-items:flex-end;justify-content:space-between;gap:28px;margin-bottom:28px}
+#campus-reach .reach-header-copy{max-width:775px}
+#campus-reach h2{font-size:clamp(2.15rem,4.4vw,4.15rem);line-height:1.05;letter-spacing:-.05em;margin:12px 0 15px}
+#campus-reach h2 em{font-style:normal;background:linear-gradient(100deg,#35cfff,#a16bff,#ed5ecb);-webkit-background-clip:text;background-clip:text;color:transparent}
+#campus-reach .reach-header p{font-size:1rem;line-height:1.6;color:#bbc8e0;max-width:720px;margin:0}
+#campus-reach .reach-source{white-space:nowrap;color:#a6b6d2;font-size:.79rem;border:1px solid rgba(161,190,241,.19);background:rgba(18,30,51,.64);border-radius:100px;padding:9px 14px;display:flex;align-items:center;gap:8px}
+#campus-reach .reach-source i{width:8px;height:8px;border-radius:50%;background:#b5ff4b;box-shadow:0 0 12px #8dfa56}
+#campus-reach .reach-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:18px}
+#campus-reach .reach-stat{position:relative;overflow:hidden;padding:20px 23px;border-radius:17px;background:linear-gradient(140deg,rgba(21,33,59,.94),rgba(11,19,38,.94));border:1px solid rgba(145,173,227,.19)}
+#campus-reach .reach-stat b{display:block;font-size:clamp(2rem,3.6vw,3.25rem);line-height:1.06;letter-spacing:-.06em;color:#f2f8ff;font-weight:850;margin-bottom:6px}
+#campus-reach .reach-stat:first-child b{color:#a6f9ff}
+#campus-reach .reach-stat:nth-child(2) b{color:#c28fff}
+#campus-reach .reach-stat span{display:block;font-size:.79rem;font-weight:730;letter-spacing:.01em;color:#b9c7de;line-height:1.45}
+#campus-reach .reach-stage{border:1px solid rgba(151,181,233,.21);border-radius:22px;overflow:hidden;background:linear-gradient(155deg,rgba(19,30,52,.98),rgba(6,12,28,.99));box-shadow:0 30px 75px rgba(0,0,0,.24)}
+#campus-reach .reach-toolbar{display:flex;gap:16px;justify-content:space-between;align-items:center;padding:17px 20px;border-bottom:1px solid rgba(153,176,226,.16);background:rgba(11,20,37,.85)}
+#campus-reach .reach-filters{display:flex;gap:7px;flex-wrap:wrap}
+#campus-reach .reach-filter{border:1px solid rgba(154,190,230,.18);border-radius:100px;padding:10px 15px;background:transparent;color:#aebed8;font:inherit;font-size:.81rem;font-weight:800;cursor:pointer;white-space:nowrap;transition:background .18s,color .18s,border .18s}
+#campus-reach .reach-filter:hover{background:rgba(114,91,243,.19);color:#fff}
+#campus-reach .reach-filter[aria-pressed="true"]{background:linear-gradient(100deg,#684aff,#9c57df);border-color:#8e76ff;box-shadow:0 8px 22px rgba(105,78,252,.15);color:#fff}
+#campus-reach .reach-search{display:flex;align-items:center;gap:9px;background:#0c1527;border:1px solid rgba(147,174,227,.22);border-radius:12px;padding:10px 13px;width:min(100%,272px)}
+#campus-reach .reach-search svg{flex-shrink:0;color:#8698ba}
+#campus-reach .reach-search input{min-width:0;width:100%;background:none;border:0;outline:0;color:#fff;font:inherit;font-size:.85rem}
+#campus-reach .reach-search input::placeholder{color:#8a9bb6}
+#campus-reach .reach-grid{display:grid;grid-template-columns:minmax(0,1fr) 287px;min-height:515px}
+#campus-reach .reach-map-column{min-width:0;position:relative;border-right:1px solid rgba(160,190,245,.18)}
+#campus-reach .reach-map-viewport{width:100%;overflow:auto;scrollbar-color:rgba(114,142,194,.3) transparent}
+#campus-reach .reach-map-stage{position:relative;min-width:700px;width:100%;aspect-ratio:980/585;overflow:hidden;background:#080f20}
+#campus-reach .reach-map-svg{display:block;width:100%;height:100%;overflow:visible}
+#campus-reach .reach-map-svg image{pointer-events:none}
+#campus-reach .reach-map-pin{cursor:pointer;outline:none;transition:opacity .18s}
+#campus-reach .reach-map-pin .pin-glow{fill:rgba(103,80,255,.28)}
+#campus-reach .reach-map-pin .pin-ring{fill:rgba(109,71,249,.97);stroke:rgba(230,221,255,.88);stroke-width:1.5}
+#campus-reach .reach-map-pin .pin-num{font-family:inherit;font-size:12px;font-weight:860;fill:white;text-anchor:middle;pointer-events:none;dominant-baseline:middle}
+#campus-reach .reach-map-pin.is-added .pin-ring{stroke:#84ecff;stroke-width:2.8}
+#campus-reach .reach-map-pin.is-selected .pin-glow{fill:rgba(141,113,255,.54)}
+#campus-reach .reach-map-pin.is-selected .pin-ring{fill:#aa5ff3;stroke:#bafbff;stroke-width:3}
+#campus-reach .reach-map-pin:focus-visible .pin-ring{stroke:#baff69;stroke-width:4}
+#campus-reach .reach-map-pin:hover .pin-ring{fill:#bb61fb;stroke:#dbfaff;stroke-width:3}
+#campus-reach .reach-map-pin.is-hidden{display:none}
+#campus-reach .reach-map-label{position:absolute;top:19px;left:21px;display:flex;align-items:center;gap:8px;padding:7px 10px;border-radius:100px;background:rgba(9,17,30,.8);border:1px solid rgba(143,171,221,.22);color:#e1ecff;font-size:.74rem;font-weight:800;pointer-events:none}
+#campus-reach .reach-map-label .reach-pulse{width:6px;height:6px;background:#b8f963;border-radius:50%}
+#campus-reach .reach-map-tooltip{display:none;position:absolute;z-index:3;max-width:270px;min-width:180px;padding:12px 15px;border:1px solid #9179fa;border-radius:11px;background:rgba(10,14,31,.96);box-shadow:0 15px 40px rgba(0,0,0,.4);color:#fff;pointer-events:none}
+#campus-reach .reach-map-tooltip strong{display:block;font-size:.86rem;line-height:1.4}
+#campus-reach .reach-map-tooltip small{color:#aebfde;font-size:.75rem;line-height:1.35;display:block;margin-top:5px}
+#campus-reach .reach-zoom{position:absolute;right:20px;bottom:18px;z-index:4;display:flex;gap:5px;background:rgba(9,16,29,.9);padding:5px;border-radius:11px;border:1px solid rgba(180,195,242,.21)}
+#campus-reach .reach-zoom button{width:33px;height:33px;display:grid;place-items:center;background:rgba(23,38,66,.87);color:white;border:0;border-radius:7px;font-size:1.18rem;font-weight:600;cursor:pointer}
+#campus-reach .reach-zoom button:hover{background:rgba(112,82,254,.58)}
+#campus-reach .reach-aside{padding:25px 22px 21px;background:radial-gradient(circle at 100% 0,rgba(109,65,229,.18),transparent 49%),rgba(8,14,29,.87)}
+#campus-reach .reach-aside-kicker{color:#8bf5ff;font-size:.72rem;letter-spacing:.15em;text-transform:uppercase;font-weight:870}
+#campus-reach .reach-aside h3{font-size:1.35rem;line-height:1.16;letter-spacing:-.035em;margin:11px 0 10px}
+#campus-reach .reach-aside p{font-size:.84rem;color:#a5b7d4;line-height:1.55}
+#campus-reach .reach-active-badge{display:inline-flex;align-items:center;gap:6px;color:#b6dffe;background:rgba(39,95,145,.19);border-radius:100px;padding:5px 9px;font-size:.71rem;font-weight:800;border:1px solid rgba(120,186,233,.23);margin:2px 0 10px}
+#campus-reach .reach-active-badge.new{color:#d9ff99;border-color:rgba(167,240,112,.26);background:rgba(100,144,55,.17)}
+#campus-reach .reach-chapter-title{color:#7fa0ce;font-size:.7rem;font-weight:900;letter-spacing:.14em;text-transform:uppercase;border-top:1px solid rgba(147,185,227,.15);padding-top:16px;margin:14px 0 11px}
+#campus-reach .reach-chapter-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:7px;max-height:205px;overflow:auto}
+#campus-reach .reach-chapter-list li{padding:8px 10px;color:#e0ecfb;border:1px solid rgba(165,189,242,.12);border-radius:9px;background:rgba(18,28,47,.7);font-size:.79rem;display:flex;justify-content:space-between;gap:8px}
+#campus-reach .reach-chapter-list li span{font-size:.66rem;color:#91e2bd;font-weight:900}
+#campus-reach .reach-chapter-list li span.new{color:#b5ff68}
+#campus-reach .reach-addition-box{margin-top:15px;border:1px solid rgba(154,123,250,.3);background:linear-gradient(95deg,rgba(117,83,248,.14),rgba(53,183,208,.07));padding:13px;border-radius:12px}
+#campus-reach .reach-addition-box strong{display:block;color:#eff2ff;font-size:.82rem;margin-bottom:9px}
+#campus-reach .reach-quick-link{width:100%;margin-top:6px;display:flex;justify-content:space-between;gap:8px;align-items:center;background:transparent;border:0;border-top:1px solid rgba(150,176,229,.15);padding:10px 0 3px;color:#b7c3fa;text-align:left;font-size:.81rem;cursor:pointer;font-weight:760}
+#campus-reach .reach-quick-link:hover{color:#fff}
+#campus-reach .reach-result-list{margin-top:13px;max-height:160px;overflow:auto;display:none}
+#campus-reach .reach-result-list:not(:empty){display:block}
+#campus-reach .reach-result{display:block;width:100%;padding:10px 6px;color:#d9e9fe;font:inherit;text-align:left;background:transparent;border:0;border-bottom:1px solid rgba(147,180,228,.13);cursor:pointer;font-size:.77rem}
+#campus-reach .reach-result:hover{background:rgba(92,66,219,.15)}
+#campus-reach .reach-foot{padding:13px 20px;border-top:1px solid rgba(141,172,222,.16);display:flex;align-items:center;justify-content:space-between;gap:17px;flex-wrap:wrap;background:#0a1425}
+#campus-reach .reach-legend{display:flex;align-items:center;gap:15px;flex-wrap:wrap;font-size:.74rem;color:#bac7dc}
+#campus-reach .reach-legend span{display:inline-flex;align-items:center;gap:6px}
+#campus-reach .reach-legend i{display:inline-flex;width:16px;height:16px;border-radius:50%;align-items:center;justify-content:center;background:#7051e7;border:1px solid #af9ff8;font-size:.55rem;color:white;font-style:normal}
+#campus-reach .reach-legend i.new{border:2px solid #86e9ff}
+#campus-reach .reach-foot small{color:#869bbd;font-size:.7rem;line-height:1.45;max-width:550px}
+#campus-reach a:focus-visible,#campus-reach button:focus-visible,#campus-reach input:focus-visible{outline:2px solid #a9f3ff;outline-offset:3px}
+@media(max-width:1080px){#campus-reach .reach-grid{grid-template-columns:minmax(0,1fr) 258px}#campus-reach .reach-toolbar{flex-wrap:wrap}#campus-reach .reach-search{flex:1;width:auto;max-width:none;min-width:175px}}
+@media(max-width:760px){#campus-reach{padding:62px 0}#campus-reach .reach-header{flex-direction:column;align-items:flex-start}#campus-reach .reach-source{white-space:normal}#campus-reach .reach-stats{grid-template-columns:repeat(2,minmax(0,1fr))}#campus-reach .reach-stat{padding:16px}#campus-reach .reach-grid{grid-template-columns:1fr}#campus-reach .reach-map-column{border-right:0;border-bottom:1px solid rgba(160,190,245,.18)}#campus-reach .reach-map-stage{min-width:740px}#campus-reach .reach-toolbar{padding:15px}#campus-reach .reach-filter{padding:8px 12px}#campus-reach .reach-aside{padding:22px}#campus-reach .reach-chapter-list{max-height:195px}#campus-reach .reach-zoom{right:16px;bottom:12px}#campus-reach .reach-foot{padding:16px}}
+@media(max-width:390px){#campus-reach .reach-stats{gap:9px}#campus-reach .reach-stat b{font-size:2.2rem}#campus-reach .reach-filter{font-size:.75rem}#campus-reach .reach-header h2{font-size:2.4rem}}
+@media(prefers-reduced-motion:reduce){#campus-reach .reach-filter,#campus-reach .reach-map-pin{transition:none}}
