@@ -273,6 +273,14 @@ a:focus-visible,button:focus-visible{outline:3px solid #4179ed;outline-offset:5p
  .proof-photo-label,.collectibles-photo-label{left:18px;bottom:17px;font-size:9px}
 }
 
+/* Use the supplied visual references for the Sampling and Rewind venture cards. */
+.portfolio .project .portfolio-photo-visual{overflow:hidden;display:flex;align-items:center;justify-content:center}
+.portfolio .project .portfolio-photo-visual img{display:block;width:100%;height:100%;position:absolute;inset:0}
+.portfolio .project .sampling-photo-visual{background:#eee4de}
+.portfolio .project .sampling-photo-visual img{object-fit:cover;object-position:50% 48%}
+.portfolio .project .rewind-photo-visual{background:#fff2f6}
+.portfolio .project .rewind-photo-visual img{object-fit:contain;object-position:center center}
+
 </style>
 </head>
 <body>
@@ -309,12 +317,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #4179ed;outline-offset:5p
         <a class="proj-link" href="/samplingforgood/" target="_blank" rel="noopener noreferrer">Explore Sampling for Good <span aria-hidden="true">↗</span></a>
         <div class="proj-meta">Sampling · Measurable engagement · Charitable impact</div>
       </div>
-      <div class="project-visual sampling-visual" role="img" aria-label="Sampling for Good visual highlighting real people, proven drops, and positive impact">
-        <div class="sampling-brand-lockup">
-          <span class="sampling-graphic-star" aria-hidden="true">✳</span>
-          <strong>SAMPLING<br>FOR GOOD<span class="dot-accent">.</span></strong>
-          <span class="sampling-graphic-caption">REAL PEOPLE <i></i> PROVEN DROPS <i></i> POSITIVE IMPACT</span>
-        </div>
+      <div class="project-visual portfolio-photo-visual sampling-photo-visual">
+        <img src="/assets/sampling-for-good-phone.webp" alt="Sampling for Good phone in front of a university chapter house, featuring a Make-A-Wish sampling activation" loading="lazy" decoding="async">
       </div>
     </article>
 
@@ -326,9 +330,8 @@ a:focus-visible,button:focus-visible{outline:3px solid #4179ed;outline-offset:5p
         <a class="proj-link" href="/rewind/#select" target="_blank" rel="noopener noreferrer">Explore Rewind Medical Clinics <span aria-hidden="true">↗</span></a>
         <div class="proj-meta">Illustrative interface concept · Medical decisions require clinicians</div>
       </div>
-      <div class="project-visual medical-visual" role="img" aria-label="Existing Rewind wellness consultation interface preview">
-        <span class="med-top">REWIND <span>MEDICAL CLINICS</span></span>
-        <div class="med-device"><small>YOUR WELLNESS, REIMAGINED</small><h4>What would you<br>like to optimize?</h4><div class="med-options"><span>Longevity</span><span>Recovery</span><span>Focus</span><span>Energy</span></div><div class="med-pill">Clinician review →</div></div>
+      <div class="project-visual portfolio-photo-visual rewind-photo-visual">
+        <img src="/assets/rewind-woman-welcome-preview.png" alt="Rewind Medical Clinics Woman welcome screen with Level Up, Level Set and Hear Me Roar" loading="lazy" decoding="async">
       </div>
     </article>
 
