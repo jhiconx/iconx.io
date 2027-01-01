@@ -223,6 +223,56 @@ a:focus-visible,button:focus-visible{outline:3px solid #4179ed;outline-offset:5p
  .sample-overlay{left:18px;right:18px;bottom:18px}
  .sample-overlay strong{font-size:21px}
 }
+
+/* Portfolio: identical full-width presentation for each incubated project. */
+.portfolio .project-grid{grid-template-columns:minmax(0,1fr);gap:25px}
+.portfolio .project{display:grid;grid-template-columns:minmax(0,1.03fr) minmax(0,.97fr);min-height:370px;align-items:stretch}
+.portfolio .project .project-text{grid-column:1;grid-row:1;order:1;min-width:0;padding:clamp(29px,3.8vw,52px);display:flex;flex-direction:column;justify-content:center;align-items:flex-start}
+.portfolio .project .project-visual{grid-column:2;grid-row:1;order:2;height:auto;min-height:370px;width:100%}
+.portfolio .project h3{font-size:clamp(31px,3.25vw,46px);max-width:550px;margin-bottom:15px}
+.portfolio .project p{max-width:555px;font-size:14.5px;line-height:1.73;margin:0 0 18px}
+.portfolio .project .portfolio-tagline{font:800 clamp(17px,1.55vw,21px)/1.35 'Space Grotesk',sans-serif;letter-spacing:-.025em;color:#314c3a;margin:0 0 16px}
+.portfolio .project .proj-link{margin-top:5px}
+.portfolio .project .proj-meta{margin-top:22px}
+.portfolio .project .dot-accent{color:#67984f}
+.sampling-visual{display:flex;align-items:center;justify-content:center;isolation:isolate;background:radial-gradient(ellipse at 85% 14%,#39537c 0%,transparent 45%),radial-gradient(ellipse at 15% 100%,#2b3950,transparent 55%),#0c1321;color:#f6f8f7}
+.sampling-visual:before{content:"";position:absolute;inset:13% -24%;border:1px solid #b7ff5c22;border-radius:50%;transform:rotate(-20deg);box-shadow:0 0 0 52px #bad6ff08,0 0 0 112px #bd9afc08}
+.sampling-brand-lockup{position:relative;z-index:1;padding:30px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:19px;text-align:center;width:100%}
+.sampling-graphic-star{color:#b7ff5c;font-size:52px;line-height:1}
+.sampling-brand-lockup strong{font:800 clamp(43px,4.5vw,67px)/.98 'Space Grotesk',sans-serif;letter-spacing:-.072em}
+.sampling-brand-lockup .dot-accent{color:#b7ff5c}
+.sampling-graphic-caption{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px;font:800 10px/1.5 'Space Grotesk',sans-serif;letter-spacing:.11em;color:#c8d5d4}
+.sampling-graphic-caption i{display:block;width:5px;height:5px;border-radius:50%;background:#b7ff5c}
+.proof-visual{background:#1a2430}
+.proof-visual img,.collectibles-visual img{position:absolute;inset:0;width:100%;height:100%;display:block;object-fit:cover}
+.proof-visual img{object-position:50% 37%}
+.proof-visual:after,.collectibles-visual:after{content:"";position:absolute;inset:35% 0 0;background:linear-gradient(to bottom,transparent,rgba(3,8,19,.70));pointer-events:none}
+.proof-photo-label,.collectibles-photo-label{position:absolute;z-index:2;left:26px;bottom:25px;color:#fff;letter-spacing:.10em;font-weight:800;font-size:11px;text-shadow:0 2px 12px #0009}
+.collectibles-visual{background:#0a061a}
+.collectibles-visual img{object-position:75% center}
+.portfolio .project .medical-visual .med-device{max-width:400px;min-height:248px}
+.portfolio .project .pos-visual .phone{transform:rotate(-6deg)}
+@media(max-width:790px){
+ .portfolio .project{grid-template-columns:minmax(0,1fr);min-height:0}
+ .portfolio .project .project-visual{grid-column:1;grid-row:1;order:0;height:290px;min-height:290px}
+ .portfolio .project .project-text{grid-column:1;grid-row:2;order:1;padding:30px 28px}
+ .portfolio .project h3{font-size:clamp(32px,6vw,42px)}
+ .portfolio .project p{font-size:14px}
+ .portfolio .project .portfolio-tagline{font-size:19px}
+ .sampling-brand-lockup strong{font-size:clamp(45px,9vw,65px)}
+ .portfolio .project .med-device{min-height:208px}
+}
+@media(max-width:390px){
+ .portfolio .project .project-visual{height:258px;min-height:258px}
+ .portfolio .project .project-text{padding:26px 22px}
+ .portfolio .project h3{font-size:31px}
+ .portfolio .proj-top{flex-wrap:wrap;justify-content:flex-start;align-items:center;gap:7px}
+ .portfolio .proj-number{white-space:nowrap;font-size:11px}
+ .portfolio .proj-tag{font-size:9px;padding:5px 8px;max-width:100%;white-space:normal}
+ .sampling-graphic-caption{font-size:8px;gap:6px}
+ .proof-photo-label,.collectibles-photo-label{left:18px;bottom:17px;font-size:9px}
+}
+
 </style>
 </head>
 <body>
@@ -248,19 +298,80 @@ a:focus-visible,button:focus-visible{outline:3px solid #4179ed;outline-offset:5p
 <section class="section portfolio" id="ventures">
 <div class="container">
   <div class="section-heading reveal"><div><div class="eyebrow"><span class="bullet"></span>01 / OUR PORTFOLIO</div><h2>Ideas with somewhere<br>to <em style="font-style:normal;color:#59794a">go.</em></h2></div><p>Different industries. Shared conviction: the most important technologies are the ones people actually use.</p></div>
-  <div class="filters reveal" role="group" aria-label="Filter ventures"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="consumer" aria-pressed="false">Consumer</button><button class="filter" data-filter="health" aria-pressed="false">Health + Wellness</button><button class="filter" data-filter="commerce" aria-pressed="false">Retail Technology</button></div>
+  <div class="filters reveal" role="group" aria-label="Filter ventures"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="consumer" aria-pressed="false">Consumer</button><button class="filter" data-filter="health" aria-pressed="false">Health + Wellness</button><button class="filter" data-filter="commerce" aria-pressed="false">Retail Technology</button><button class="filter" data-filter="collectibles" aria-pressed="false">Collectibles</button></div>
   <div class="project-grid">
-    <article class="project featured reveal" data-category="consumer">
-      <div class="project-visual photo-board"><img class="photo" src="assets/campus-sampling.webp" alt="Real-world consumer sampling at a university campus"><span class="sample-stamp">PRODUCTS × PEOPLE × PURPOSE</span><div class="sample-overlay"><div><span>Campus + community activation</span><br><strong>Discovery, in real life.</strong></div><div class="sample-qr" aria-label="QR sampling concept">SCAN<br>+ SAMPLE</div></div></div>
-      <div class="project-text"><div class="proj-top"><span class="proj-number">VENTURE 001</span><span class="proj-tag">Sampling · One4One</span></div><h3>Sampling<br>for Good<span style="color:#89ac61">.</span></h3><p>Sampling that means something. An AI-assisted model connecting brands with campuses, communities, and real-world events—turning product discovery into measurable engagement and opportunities for charitable impact.</p><a class="proj-link" href="/samplingforgood" target="_blank" rel="noopener noreferrer" aria-label="Explore the Sampling for Good project on Iconx.io (opens in new tab)">Explore the sampling project <span aria-hidden="true">↗</span></a><div class="proj-meta">Sample AI / One4One / Real-world engagement</div></div>
+    <article class="project reveal" data-category="consumer" id="venture-sampling">
+      <div class="project-text">
+        <div class="proj-top"><span class="proj-number">VENTURE 001</span><span class="proj-tag">SAMPLING · ONE4ONE</span></div>
+        <h3>Sampling for Good<span class="dot-accent">.</span></h3>
+        <p class="portfolio-tagline">Real People. Proven Drops. Positive Impact.</p>
+        <p>For the first time Samples can be tracked and users can be retargetted.</p>
+        <a class="proj-link" href="/samplingforgood/" target="_blank" rel="noopener noreferrer">Explore Sampling for Good <span aria-hidden="true">↗</span></a>
+        <div class="proj-meta">Sampling · Measurable engagement · Charitable impact</div>
+      </div>
+      <div class="project-visual sampling-visual" role="img" aria-label="Sampling for Good visual highlighting real people, proven drops, and positive impact">
+        <div class="sampling-brand-lockup">
+          <span class="sampling-graphic-star" aria-hidden="true">✳</span>
+          <strong>SAMPLING<br>FOR GOOD<span class="dot-accent">.</span></strong>
+          <span class="sampling-graphic-caption">REAL PEOPLE <i></i> PROVEN DROPS <i></i> POSITIVE IMPACT</span>
+        </div>
+      </div>
     </article>
-    <article class="project reveal" data-category="health">
-      <div class="project-visual medical-visual"><span class="med-top">REWIND <span>× LEGACY</span></span><div class="med-device"><small>YOUR WELLNESS, REIMAGINED</small><h4>What would you<br>like to optimize?</h4><div class="med-options"><span>Longevity</span><span>Recovery</span><span>Focus</span><span>Energy</span></div><div class="med-pill">Clinician review →</div></div></div>
-      <div class="project-text"><div class="proj-top"><span class="proj-number">VENTURE 002</span><span class="proj-tag">Health · AI</span></div><h3>Rewind × Legacy<br>Performance Sciences</h3><p>A more intelligent way to explore wellness. A guided experience pairs personal goals with educational treatment pathways and a clinician-review step, simplifying discovery before checkout.</p><a class="proj-link" href="/rewind/" target="_blank" rel="noopener noreferrer">Explore the collaboration <span aria-hidden="true">↗</span></a><div class="proj-meta">Illustrative interface concept · Medical decisions require clinicians</div></div>
+
+    <article class="project reveal" data-category="health" id="venture-rewind">
+      <div class="project-text">
+        <div class="proj-top"><span class="proj-number">VENTURE 002</span><span class="proj-tag">HEALTH · AI</span></div>
+        <h3>Rewind Medical Clinics</h3>
+        <p>A more intelligent way to explore wellness. A guided experience pairs personal goals with educational treatment pathways and a clinician-review step, simplifying discovery before checkout.</p>
+        <a class="proj-link" href="/rewind/#select" target="_blank" rel="noopener noreferrer">Explore Rewind Medical Clinics <span aria-hidden="true">↗</span></a>
+        <div class="proj-meta">Illustrative interface concept · Medical decisions require clinicians</div>
+      </div>
+      <div class="project-visual medical-visual" role="img" aria-label="Existing Rewind wellness consultation interface preview">
+        <span class="med-top">REWIND <span>MEDICAL CLINICS</span></span>
+        <div class="med-device"><small>YOUR WELLNESS, REIMAGINED</small><h4>What would you<br>like to optimize?</h4><div class="med-options"><span>Longevity</span><span>Recovery</span><span>Focus</span><span>Energy</span></div><div class="med-pill">Clinician review →</div></div>
+      </div>
     </article>
-    <article class="project reveal" data-category="commerce">
-      <div class="project-visual pos-visual"><div class="pos-orbit"></div><div class="pos-card"><strong>✓ Reward verified</strong><span>POINT OF SALE / MOBILE FIRST</span></div><div class="phone"><h4>InstaRedeem</h4><small>RETAIL REWARDS</small><div class="pos-field">Shopper phone or QR</div><div class="pos-field">Eligible reward found ✓</div><div class="pos-btn">REDEEM</div><div class="pos-ok">✓ Confirmation recorded</div></div></div>
-      <div class="project-text"><div class="proj-top"><span class="proj-number">VENTURE 003</span><span class="proj-tag">Commerce · POS</span></div><h3>InstaRedeem<br>POS</h3><p>Scan. Verify. Redeem. A streamlined, mobile-first redemption experience for store associates that bridges digital rewards and in-store shopping—and helps turn sampling into return visits.</p><a class="proj-link" href="/instaredeem/" target="_blank" rel="noopener noreferrer">Explore InstaRedeem POS <span aria-hidden="true">↗</span></a><div class="proj-meta">Illustrative interface concept · Retail checkout activation</div></div>
+
+    <article class="project reveal" data-category="consumer" id="venture-proof-human">
+      <div class="project-text">
+        <div class="proj-top"><span class="proj-number">VENTURE 003</span><span class="proj-tag">CAMPUS · HUMAN CONNECTION</span></div>
+        <h3>Proof of Human</h3>
+        <p class="portfolio-tagline">Four years on campus. A lifetime with your brand.</p>
+        <p>The world is becoming increasingly artificial. College is still very real. Meet the people behind the impressions through memorable product experiences, campus communities, and opportunities to engage again and again.</p>
+        <a class="proj-link" href="/real-for-life/" target="_blank" rel="noopener noreferrer">Explore Proof of Human <span aria-hidden="true">↗</span></a>
+        <div class="proj-meta">Real people · Campus experiences · Brand relationships</div>
+      </div>
+      <div class="project-visual proof-visual">
+        <img src="assets/campus-can.jpg" alt="University of Arizona student at a real-world product sampling event" loading="lazy">
+        <span class="proof-photo-label">HUMAN MOMENTS. LASTING CONNECTIONS.</span>
+      </div>
+    </article>
+
+    <article class="project reveal" data-category="commerce" id="venture-instaredeem">
+      <div class="project-text">
+        <div class="proj-top"><span class="proj-number">VENTURE 004</span><span class="proj-tag">COMMERCE · POS</span></div>
+        <h3>InstaRedeem POS</h3>
+        <p>Scan. Verify. Redeem. A streamlined, mobile-first redemption experience for store associates that bridges digital rewards and in-store shopping—and helps turn sampling into return visits.</p>
+        <a class="proj-link" href="/instaredeem/" target="_blank" rel="noopener noreferrer">Explore InstaRedeem POS <span aria-hidden="true">↗</span></a>
+        <div class="proj-meta">Illustrative interface concept · Retail checkout activation</div>
+      </div>
+      <div class="project-visual pos-visual" role="img" aria-label="Existing InstaRedeem mobile point-of-sale interface preview">
+        <div class="pos-orbit"></div><div class="pos-card"><strong>✓ Reward verified</strong><span>POINT OF SALE / MOBILE FIRST</span></div><div class="phone"><h4>InstaRedeem</h4><small>RETAIL REWARDS</small><div class="pos-field">Shopper phone or QR</div><div class="pos-field">Eligible reward found ✓</div><div class="pos-btn">REDEEM</div><div class="pos-ok">✓ Confirmation recorded</div></div>
+      </div>
+    </article>
+
+    <article class="project reveal" data-category="collectibles" id="venture-collectibles">
+      <div class="project-text">
+        <div class="proj-top"><span class="proj-number">VENTURE 005</span><span class="proj-tag">AI · COLLECTIBLES</span></div>
+        <h3>Iconx Collectibles</h3>
+        <p>AI-assisted authentication, condition grading, ownership history, and market intelligence for physical collectibles.</p>
+        <a class="proj-link" href="/collectibles" target="_blank" rel="noopener noreferrer">Explore Iconx Collectibles <span aria-hidden="true">↗</span></a>
+        <div class="proj-meta">Collectibles · AI grading · Provenance on Base</div>
+      </div>
+      <div class="project-visual collectibles-visual">
+        <img src="assets/collectibles-hero.webp" alt="Red, black and white vintage basketball sneaker from the existing Iconx Collectibles application" loading="lazy">
+        <span class="collectibles-photo-label">EVERY COLLECTIBLE HAS A STORY.</span>
+      </div>
     </article>
   </div>
 </div></section>
