@@ -3,289 +3,288 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Real For Life: four years on campus, a lifetime with your brand. Explore Iconx.io's human-first campus activation strategy, The Four Year Effect.">
-  <meta name="theme-color" content="#070c19">
-  <title>Real For Life | Iconx.io</title>
-  <!-- Iconx.io X browser icon -->
-  <link rel="icon" type="image/x-icon" href="/favicon.ico?v=iconx-20261214">
-  <link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png?v=iconx-20261214">
-  <link rel="apple-touch-icon" sizes="180x180" href="/assets/apple-touch-icon.png?v=iconx-20261214">
+  <meta name="theme-color" content="#08090e">
+  <meta name="description" content="Iconx.io is a next-generation incubator exploring AI, blockchain, consumer experiences, and commerce technology.">
+  <title>Iconx.io — Venture Incubator / Concept Preview</title>
+  <link rel="icon" type="image/png" href="assets/iconx-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#090b10;--bg:#090b10;--surface:#11151c;--line:rgba(255,255,255,.14);--white:#f4f7f5;--muted:#a3adb9;--mint:#b7ff5c;--cyan:#70dff1;--purple:#bd9afc;--max:1330px}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--white);font-family:'DM Sans',Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+button,a{font:inherit}
+a{color:inherit;text-decoration:none}button{cursor:pointer}img{max-width:100%;display:block}
+.container{width:min(calc(100% - 80px),var(--max));margin:auto}
+.eyebrow{display:inline-flex;gap:10px;align-items:center;font-size:11px;font-weight:800;letter-spacing:.17em;text-transform:uppercase}
+.eyebrow .bullet{width:7px;height:7px;border-radius:50%;background:var(--mint);box-shadow:0 0 15px rgba(183,255,92,.7)}
+.topnote{height:32px;display:flex;align-items:center;justify-content:center;background:#c2ff75;color:#10140d;font-size:10px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+.site-header{position:sticky;top:0;z-index:100;backdrop-filter:blur(23px);-webkit-backdrop-filter:blur(23px);background:rgba(9,11,16,.86);border-bottom:1px solid rgba(255,255,255,.10)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:79px;gap:26px}
+.brand{display:flex;align-items:center;gap:12px;white-space:nowrap}
+.brand img{height:43px;width:43px;border-radius:12px}
+.brand-info strong{font:700 23px/1 'Space Grotesk',sans-serif;letter-spacing:-.07em}
+.brand-info span{display:block;font-size:9px;letter-spacing:.15em;font-weight:800;color:#98a1ad;margin-top:5px;text-transform:uppercase}
+.navlinks{display:flex;align-items:center;gap:36px}
+.navlinks a{font-size:12px;font-weight:700;color:#c3c9cf;transition:color .2s}
+.navlinks a:hover{color:var(--mint)}
+.nav-cta{border:1px solid rgba(255,255,255,.28);border-radius:4px;padding:13px 17px;font-size:11px;font-weight:800;letter-spacing:.09em;text-transform:uppercase;display:flex;align-items:center;gap:20px;transition:background .2s,color .2s}
+.nav-cta:hover{background:var(--mint);color:#151914;border-color:var(--mint)}
+.mobile-toggle{display:none;background:transparent;color:white;border:1px solid #363b41;border-radius:5px;padding:10px 12px;font-size:20px;line-height:1}
+.hero{min-height:735px;position:relative;overflow:hidden;display:flex;align-items:center;border-bottom:1px solid rgba(255,255,255,.1)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(8,10,15,.99) 0%,rgba(8,10,15,.94) 33%,rgba(8,10,15,.3) 100%),radial-gradient(ellipse at 90% 25%,rgba(45,109,185,.31),transparent 46%),radial-gradient(ellipse at 70% 95%,rgba(126,52,166,.19),transparent 46%);z-index:1}
+.hero-grid-back{position:absolute;inset:-1px;background-image:linear-gradient(rgba(111,183,205,.08) 1px,transparent 1px),linear-gradient(90deg,rgba(111,183,205,.08) 1px,transparent 1px);background-size:86px 86px;transform:perspective(650px) rotateX(14deg) scale(1.5);opacity:.38}
+.hero-orbit{position:absolute;right:-90px;top:-88px;width:900px;aspect-ratio:1;border:1px solid rgba(160,234,252,.22);border-radius:50%;transform:rotate(-26deg) scaleX(.78);box-shadow:inset 0 0 120px rgba(80,136,206,.07);animation:floatOrbit 16s ease-in-out infinite alternate}
+.hero-orbit:before,.hero-orbit:after{content:"";position:absolute;inset:100px;border:1px solid rgba(135,172,250,.27);border-radius:50%}
+.hero-orbit:after{inset:205px;border-color:rgba(190,138,254,.36)}
+.hero-core{position:absolute;width:320px;height:320px;right:235px;top:165px;border-radius:50%;background:radial-gradient(circle at 36% 34%,#d5f8ff 0%,#81caea 12%,#3c75ad 28%,#222b68 52%,#080d25 73%);box-shadow:0 0 60px rgba(84,159,255,.32),0 0 210px rgba(41,65,131,.26);filter:contrast(1.05)}
+.hero-core:after{content:"";position:absolute;inset:-34px;border-radius:50%;border:1px solid rgba(147,232,255,.11)}
+.hero-streak{position:absolute;right:-160px;top:495px;height:85px;width:850px;background:linear-gradient(90deg,transparent,rgba(125,205,255,.17),transparent);transform:rotate(-29deg);filter:blur(8px)}
+@keyframes floatOrbit{0%{transform:rotate(-26deg) scaleX(.78) translateY(0)}100%{transform:rotate(-20deg) scaleX(.79) translateY(-16px)}}
+.hero>.container:not(.hero-bottom){position:relative;z-index:3;padding:105px 0 105px}
+.hero-copy{max-width:860px}
+.hero .eyebrow{color:var(--mint);margin-bottom:33px}
+.hero h1{font:700 clamp(64px,8vw,126px)/.95 'Space Grotesk',Arial,sans-serif;letter-spacing:-.085em;margin:0 0 35px;max-width:940px}
+.hero h1 em{font-style:normal;color:var(--mint)}
+.hero .desc{font-size:16px;line-height:1.85;color:#b7c0cb;max-width:525px;margin:0 0 37px}
+.hero-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:35px;justify-content:space-between;padding:17px 22px;border:1px solid transparent;font-size:12px;font-weight:800;letter-spacing:.06em;min-height:55px;border-radius:3px;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-3px)}
+.btn-green{background:var(--mint);color:#121810}.btn-line{border-color:#56606c;color:#f0f4fa;background:rgba(10,12,20,.34)}.btn-line:hover{border-color:var(--mint)}
+.arrow{font-size:21px;line-height:0}
+.hero-bottom{position:absolute;bottom:20px;left:0;right:0;z-index:4;display:flex;justify-content:space-between;gap:20px;font-size:10px;font-weight:800;color:#919cab;letter-spacing:.14em;text-transform:uppercase}
+.hero-bottom .index{display:flex;gap:12px;align-items:center}.hero-bottom .index i{height:1px;width:45px;background:var(--mint)}
+.marquee{border-bottom:1px solid rgba(255,255,255,.14);height:65px;overflow:hidden;display:flex;align-items:center;background:#0e1118}
+.marquee-track{display:flex;align-items:center;gap:40px;white-space:nowrap;animation:marquee 27s linear infinite;font:700 15px 'Space Grotesk',sans-serif;letter-spacing:.12em;color:#9ca8b4}
+.marquee-track b{color:#b6ff64;font-size:15px}
+@keyframes marquee{to{transform:translateX(-50%)}}
+.section{padding:116px 0}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:32px;margin-bottom:53px}
+.section-heading h2{font:700 clamp(40px,5.3vw,76px)/1.04 'Space Grotesk',sans-serif;letter-spacing:-.075em;margin:20px 0 0;max-width:770px}
+.section-heading p{max-width:295px;color:#9ba4b1;line-height:1.8;font-size:13px;margin:0 0 3px}
+.section-heading .eyebrow{color:#b7ff67}
+.portfolio{background:#f1f2ee;color:#171a20}
+.portfolio .section-heading .eyebrow{color:#4b6840}
+.portfolio .section-heading p{color:#59616b}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
+.filter{border:1px solid #cbd0ce;background:transparent;color:#38414b;padding:10px 16px;border-radius:99px;font-size:11px;font-weight:800;transition:.2s}
+.filter[aria-pressed="true"],.filter:hover{background:#11151c;color:#fff;border-color:#11151c}
+.project-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.project{border-radius:9px;overflow:hidden;background:#fff;border:1px solid #d8dbd9;box-shadow:0 12px 42px rgba(21,29,36,.035);transition:transform .25s,box-shadow .25s}
+.project:hover{transform:translateY(-6px);box-shadow:0 25px 60px rgba(21,29,36,.13)}
+.project[hidden]{display:none!important}
+.project.featured{grid-column:1/-1;display:grid;grid-template-columns:1.01fr .99fr}
+.project-visual{height:300px;position:relative;overflow:hidden;isolation:isolate}
+.project.featured .project-visual{height:445px;order:2}
+.project-text{padding:32px 36px 30px}
+.project.featured .project-text{order:1;padding:48px 55px;display:flex;flex-direction:column;justify-content:center}
+.proj-top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:22px}
+.proj-number{font:700 13px 'Space Grotesk',sans-serif;letter-spacing:.08em;color:#707985}
+.proj-tag{border:1px solid #d1d7d4;border-radius:99px;padding:7px 11px;font-size:10px;text-transform:uppercase;font-weight:800;letter-spacing:.08em;color:#5b6862}
+.project h3{font:700 clamp(27px,3vw,46px)/1.04 'Space Grotesk',sans-serif;letter-spacing:-.065em;margin:0 0 17px}
+.project p{color:#616974;font-size:14px;line-height:1.83;margin:0 0 25px;max-width:480px}
+.proj-link{display:inline-flex;gap:24px;align-items:center;border-bottom:1px solid #23282d;padding-bottom:8px;color:#15191e;font-size:12px;font-weight:900;align-self:flex-start}
+.proj-link:hover{color:#41772b;border-color:#41772b}
+.proj-meta{color:#7d848b;font-size:11px;display:flex;gap:8px;align-items:center;margin-top:30px}
+.proj-meta:before{content:"";height:5px;width:5px;background:#80a96b;border-radius:50%}
+.photo-board{background:#d7dfce}
+.photo-board>.photo{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 39%;filter:saturate(.94)}
+.photo-board:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,10,17,.32),transparent 80%),linear-gradient(0deg,rgba(3,7,17,.50),transparent 65%)}
+.sample-stamp{position:absolute;z-index:3;top:26px;left:30px;padding:12px 16px;background:var(--mint);color:#122018;transform:rotate(-4deg);font:800 13px 'Space Grotesk',sans-serif;letter-spacing:.08em}
+.sample-overlay{position:absolute;z-index:3;bottom:24px;left:28px;right:25px;display:flex;gap:16px;justify-content:space-between;align-items:end;color:#fff}
+.sample-overlay strong{font:700 26px/1 'Space Grotesk',sans-serif;letter-spacing:-.06em}
+.sample-overlay span{font-size:10px;text-transform:uppercase;letter-spacing:.18em;color:#d4e1db}
+.sample-qr{background:#fff;color:#111;padding:10px;border-radius:7px;font:800 13px/1.05 'Space Grotesk';text-align:center;box-shadow:0 8px 40px #0004}
+.sample-qr:before{content:"▦";display:block;font-size:38px;letter-spacing:0}
+.medical-visual{background:#dbe5e1;color:#263b38;display:flex;justify-content:center;align-items:center}
+.medical-visual:before{content:"";position:absolute;inset:-30%;background:radial-gradient(circle at 30% 20%,#f0f4eb,transparent 40%),radial-gradient(circle at 70% 80%,#a0ccca,transparent 46%)}
+.med-top{position:absolute;top:23px;left:29px;font:800 11px 'Space Grotesk',sans-serif;letter-spacing:.12em}
+.med-top span{font-weight:400}
+.med-device{position:relative;width:70%;max-width:430px;min-height:242px;padding:24px;background:rgba(250,254,250,.93);border:1px solid #dce9e6;border-radius:16px;box-shadow:0 24px 58px #476d6c33;transform:rotate(-4deg)}
+.med-device small{display:block;color:#72918b;letter-spacing:.16em;font-size:9px;font-weight:800;margin-bottom:15px}
+.med-device h4{font:700 25px/1.1 'Space Grotesk',sans-serif;letter-spacing:-.07em;margin:0 0 18px}
+.med-options{display:flex;gap:7px;flex-wrap:wrap}
+.med-options span{border:1px solid #d1e2db;background:#f5faf6;color:#45615d;font-size:9px;font-weight:800;border-radius:20px;padding:8px 10px}
+.med-options span:first-child{background:#bfded4;color:#1d4c44}
+.med-pill{position:absolute;right:-29px;bottom:-22px;background:#255f57;color:#d3f3e9;border-radius:10px;padding:15px;font-size:10px;font-weight:800;box-shadow:0 16px 30px #073b3329;transform:rotate(5deg)}
+.pos-visual{background:#060e12;color:#fff;display:flex;align-items:center;justify-content:center}
+.pos-visual:before{content:"";position:absolute;inset:0;background:linear-gradient(45deg,rgba(97,242,207,.12),transparent 55%),repeating-linear-gradient(90deg,transparent 0px,transparent 69px,#adf4e30c 70px)}
+.pos-orbit{position:absolute;width:310px;height:310px;border:1px solid rgba(148,247,230,.16);border-radius:50%;left:-70px;bottom:-120px}
+.pos-orbit:before{content:"";position:absolute;inset:45px;border:1px solid rgba(148,247,230,.18);border-radius:50%}
+.phone{position:relative;width:185px;height:263px;border:6px solid #2d3a39;border-radius:29px;background:#e8f4ee;box-shadow:0 20px 50px rgba(0,0,0,.8),0 0 65px rgba(107,248,197,.21);transform:rotate(-8deg);padding:24px 15px;color:#17382b;display:flex;flex-direction:column;gap:8px}
+.phone:before{content:"";position:absolute;top:5px;left:50%;transform:translateX(-50%);width:49px;height:10px;background:#243330;border-radius:0 0 8px 8px}
+.phone h4{font:700 15px/1 'Space Grotesk',sans-serif;margin:1px 0 3px}
+.phone small{font-size:8px;font-weight:800;color:#728478}
+.pos-field{background:#fff;border:1px solid #cedacf;border-radius:5px;padding:11px 6px;font-size:9px;color:#6d8277}
+.pos-btn{margin-top:6px;background:#154e34;color:#fff;border-radius:6px;text-align:center;font-size:10px;padding:10px;font-weight:900}
+.pos-ok{color:#1b7a50;font-size:9px;text-align:center;font-weight:800}
+.pos-card{position:absolute;left:8%;bottom:32px;border:1px solid rgba(114,255,203,.36);background:rgba(7,18,17,.84);backdrop-filter:blur(12px);border-radius:10px;padding:16px;min-width:160px;box-shadow:0 20px 30px #0006}
+.pos-card strong{color:#b3ffdb;display:block;font:700 17px 'Space Grotesk'}
+.pos-card span{color:#92aca6;font-size:9px;letter-spacing:.08em}
+.platform{background:#090b10;color:#f3f6f7;position:relative;overflow:hidden}
+.platform:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 100% 0%,rgba(34,86,124,.22),transparent 45%);pointer-events:none}
+.platform-grid{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.pillar{min-height:270px;padding:36px 35px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);position:relative}
+.pillar .ordinal{font:700 11px 'Space Grotesk';color:var(--mint);letter-spacing:.13em}
+.pillar-icon{width:65px;height:65px;margin:23px 0;border:1px solid rgba(162,255,119,.27);border-radius:100%;display:grid;place-items:center;color:var(--mint);font:700 25px 'Space Grotesk',sans-serif}
+.pillar h3{font:700 25px 'Space Grotesk';letter-spacing:-.05em;margin:0 0 10px}
+.pillar p{font-size:12px;line-height:1.8;color:#a0aab4;margin:0}
+.thesis{background:#bbff70;color:#10170d;padding:102px 0;position:relative;overflow:hidden}
+.thesis:before{content:"ICONX";font:700 280px 'Space Grotesk',sans-serif;position:absolute;right:-100px;bottom:-143px;letter-spacing:-.12em;color:rgba(16,23,13,.05)}
+.thesis-inner{position:relative;display:grid;grid-template-columns:.35fr .65fr;gap:50px;align-items:start}
+.thesis .eyebrow{color:#284324}.thesis h2{font:700 clamp(42px,6vw,84px)/1.02 'Space Grotesk',sans-serif;letter-spacing:-.08em;margin:0}
+.thesis p{max-width:540px;font-size:16px;line-height:1.9;color:#2c3827;margin:22px 0 0}
+.thesis strong{font-weight:900}
+.contact{padding:106px 0;background:#10141b}
+.contact-panel{display:flex;justify-content:space-between;gap:44px;align-items:center;border-bottom:1px solid var(--line);padding-bottom:70px}
+.contact h2{font:700 clamp(46px,6vw,84px)/1.02 'Space Grotesk';letter-spacing:-.075em;margin:16px 0 0;max-width:720px}
+.contact h2 span{color:var(--mint)}
+.contact .eyebrow{color:#baff76}
+footer{background:#10141b;color:#a7b0be;padding:25px 0 36px}
+.foot-row{display:flex;justify-content:space-between;align-items:center;gap:25px}
+.foot-row .smallbrand{display:flex;align-items:center;gap:10px;color:#ecf5f5;font-weight:900}
+.foot-row .smallbrand img{height:30px;width:30px;border-radius:8px}
+.foot-row p{font-size:10px;line-height:1.7;margin:0;text-align:right}
+.preview-label{font-size:10px;font-weight:800;letter-spacing:.13em;text-transform:uppercase;color:#b9c1cd;margin-top:14px}
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .6s ease,transform .6s ease}.reveal.visible{opacity:1;transform:none}
+@media(max-width:1050px){.hero-core{right:0;opacity:.53}.hero-orbit{right:-380px}.hero:before{background:linear-gradient(90deg,#080a0ff2 0%,#080a0fbb 74%,#080a0f60)}.navlinks{gap:16px}.container{width:min(calc(100% - 50px),var(--max))}.project.featured{grid-template-columns:1fr 1fr}.project.featured .project-text{padding:34px}.med-device{width:80%}}
+@media(max-width:740px){.topnote{font-size:8px}.nav{height:66px}.container{width:min(calc(100% - 34px),var(--max))}.brand-info strong{font-size:20px}.navlinks{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;background:#0d1118;border-bottom:1px solid #333a44;padding:15px 25px}.navlinks.open{display:flex}.navlinks a{padding:14px 0;border-bottom:1px solid #222a31}.nav-cta{display:none}.mobile-toggle{display:block}.hero{min-height:690px}.hero .container{padding:80px 0 110px}.hero h1{font-size:clamp(55px,13vw,93px);max-width:600px}.hero .desc{font-size:14px}.hero-core{width:240px;height:240px;right:-140px;top:130px;opacity:.35}.hero-orbit{width:650px;right:-405px}.hero-bottom{font-size:8px}.hero-bottom .index i{width:20px}.section{padding:72px 0}.section-heading{display:block;margin-bottom:35px}.section-heading h2{font-size:46px}.section-heading p{margin-top:20px}.project-grid{grid-template-columns:1fr}.project.featured{grid-column:1;display:flex;flex-direction:column}.project.featured .project-visual{order:0;height:295px}.project.featured .project-text{order:1;padding:32px}.project-visual{height:280px}.project-text{padding:28px}.project h3{font-size:34px}.platform-grid{grid-template-columns:1fr}.pillar{min-height:auto;padding:29px}.thesis{padding:76px 0}.thesis-inner{grid-template-columns:1fr;gap:5px}.thesis h2{font-size:48px}.contact{padding:76px 0}.contact-panel{flex-direction:column;align-items:start;padding-bottom:50px}.contact h2{font-size:50px}.foot-row{align-items:start;flex-direction:column}.foot-row p{text-align:left}.btn{padding:15px 17px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}}
 
-  <!-- Google tag, matching the main Iconx.io website -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=GT-PHWFW6WP"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','GT-PHWFW6WP');</script>
-  <style>
-    :root{--bg:#070c19;--panel:#0e1628;--stroke:rgba(170,198,252,.19);--ink:#f5f7ff;--muted:#b7c4da;--lime:#c4ff65;--cyan:#39d4ff;--pink:#ee70df;--max:1170px}
-    *{box-sizing:border-box}
-    html{scroll-behavior:smooth}
-    body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6;overflow-x:hidden}
-    a{color:inherit;text-decoration:none}
-    img{display:block;max-width:100%}
-    button{font:inherit}
-    .container{width:min(calc(100% - 44px),var(--max));margin-inline:auto}
-    .skip{position:absolute;left:-9999px;top:10px;padding:10px;background:#fff;color:#111;z-index:200}
-    .skip:focus{left:10px}
-    .nav{position:relative;z-index:20;background:rgba(7,12,25,.94);border-bottom:1px solid var(--stroke)}
-    .nav-in{min-height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}
-    .brand{display:flex;align-items:center;gap:13px;min-width:0}
-    .brand img{width:46px;height:46px;border-radius:13px;object-fit:cover}
-    .brand strong{font-weight:850;font-size:1.27rem;display:block;line-height:1.12}
-    .brand small{display:block;color:var(--muted);font-size:.73rem;margin-top:3px}
-    .links{display:flex;align-items:center;gap:26px;font-size:.86rem;font-weight:700}
-    .links a:hover{color:var(--lime)}
-    .menu-toggle{display:none;border:1px solid var(--stroke);border-radius:11px;background:#121e30;color:white;padding:8px 12px;cursor:pointer}
-    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:13px 20px;border-radius:10px;border:1px solid transparent;font-weight:820;font-size:.94rem;transition:transform .2s,background .2s}
-    .btn:hover{transform:translateY(-2px)}
-    .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
-    .btn.lime{background:var(--lime);color:#111d1d}
-    .btn.outline{border-color:rgba(195,226,255,.48);color:white;background:rgba(9,17,35,.3)}
-    .eyebrow{text-transform:uppercase;letter-spacing:.19em;color:var(--lime);font-weight:800;font-size:.72rem}
-    .hero{position:relative;background:radial-gradient(circle at 17% 15%,rgba(65,113,226,.18),transparent 38%),radial-gradient(circle at 87% 80%,rgba(238,112,223,.12),transparent 34%)}
-    .hero-grid{padding:84px 0 90px;min-height:660px;display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:7%;align-items:center}
-    h1,h2,h3,p{margin-top:0}
-    h1{font-size:clamp(3.5rem,6.6vw,7.6rem);line-height:.99;letter-spacing:-.07em;margin:17px 0 24px;font-weight:920}
-    .gradient{background:linear-gradient(90deg,var(--cyan),#ae9cff,var(--pink));color:transparent;background-clip:text;-webkit-background-clip:text}
-    .lead{font-size:clamp(1.15rem,2vw,1.53rem);line-height:1.45;color:#edf4ff;max-width:590px;margin-bottom:20px}
-    .body-copy{color:var(--muted);font-size:1.02rem;max-width:630px}
-    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 0}
-    .hero-photo{position:relative;border-radius:25px;overflow:hidden;aspect-ratio:4/5;border:1px solid rgba(255,255,255,.24);background:#172035;box-shadow:0 25px 95px rgba(0,0,0,.46)}
-    .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 23%}
-    .hero-photo:after{content:"";position:absolute;inset:40% 0 0;background:linear-gradient(transparent,rgba(7,12,25,.84))}
-    .hero-overlay{position:absolute;bottom:22px;left:24px;right:24px;z-index:1}
-    .hero-overlay b{font-size:1.2rem;display:block}
-    .hero-overlay span{color:#e5edfa;font-size:.84rem}
-    .strip{background:#c4ff65;color:#111a17;padding:22px 0}
-    .strip-in{display:flex;align-items:center;justify-content:center;gap:40px;flex-wrap:wrap;font-size:clamp(.9rem,1.6vw,1.2rem);font-weight:850}
-    .strip span{opacity:.52}
-    .section{padding:100px 0}
-    .section.alt{background:#0a1121;border-block:1px solid rgba(255,255,255,.05)}
-    .section-head{max-width:800px;margin-bottom:40px}
-    h2{font-size:clamp(2.15rem,4.4vw,4.55rem);line-height:1.05;letter-spacing:-.055em;margin:10px 0 18px}
-    .section-head p{font-size:1.06rem;color:var(--muted)}
-    .story-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:30px;align-items:stretch}
-    .quote-panel,.story-panel,.feature-card,.stat-card{border:1px solid var(--stroke);background:linear-gradient(145deg,#111e35,#0b1427);border-radius:20px}
-    .story-panel{padding:40px}
-    .story-panel p{font-size:1.03rem;color:var(--muted)}
-    .story-panel strong{color:white}
-    .quote-panel{padding:38px;display:flex;flex-direction:column;justify-content:space-between;background:radial-gradient(circle at 100% 0,rgba(57,212,255,.23),transparent 45%),#111e35}
-    .quote-panel .quotation{font-size:clamp(1.5rem,2.5vw,2.4rem);line-height:1.2;letter-spacing:-.045em;font-weight:850}
-    .quote-panel .mini{font-size:.83rem;color:var(--lime);font-weight:900;margin-top:35px}
-    .timeline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
-    .feature-card{padding:24px;min-height:180px}
-    .feature-card .number{font-size:.82rem;color:var(--lime);font-weight:900;margin-bottom:22px}
-    .feature-card h3{font-size:1.27rem;margin-bottom:7px;letter-spacing:-.03em}
-    .feature-card p{font-size:.92rem;color:var(--muted);margin:0}
-    .economics-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px}
-    .stat-card{padding:34px}
-    .stat-big{font-size:clamp(3rem,6vw,5.4rem);line-height:1;letter-spacing:-.08em;font-weight:910;color:var(--lime);margin:16px 0}
-    .stat-card p{color:var(--muted);margin-bottom:0}
-    .stat-card h3{margin-bottom:4px}
-    .stat-question{font-size:clamp(1.6rem,2.55vw,2.65rem);font-weight:880;line-height:1.16;letter-spacing:-.045em;color:#f6f8ff;margin:16px 0 22px;max-width:520px}
-    .stat-question strong{color:var(--lime)}
-    .stat-manifesto{font-size:clamp(1rem,1.45vw,1.14rem);line-height:1.55}
-    .stat-manifesto strong{color:#d2ff8d;font-weight:850}
-    .fineprint{color:#90a1be;font-size:.78rem;margin-top:15px}
-    .ad-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
-    .ad{border:1px solid var(--stroke);border-radius:18px;padding:31px;background:#101a2e}
-    .ad small{display:block;letter-spacing:.15em;text-transform:uppercase;font-weight:800;color:var(--cyan);margin-bottom:23px}
-    .ad h3{font-size:clamp(1.5rem,3vw,2.35rem);letter-spacing:-.05em;line-height:1.14;margin-bottom:14px}
-    .ad p{margin:0;color:var(--muted);font-size:.96rem}
-    .mantra{background:linear-gradient(110deg,rgba(21,111,184,.35),rgba(192,72,210,.23));border:1px solid var(--stroke);border-radius:24px;text-align:center;padding:65px 30px}
-    .mantra h2{margin-top:15px;font-size:clamp(2.3rem,5vw,5.1rem)}
-    .mantra p{color:#d6e7ff;max-width:680px;margin:0 auto 24px;font-size:1.15rem}
-    .footer{border-top:1px solid var(--stroke);padding:35px 0;color:var(--muted);font-size:.86rem}
-    .footer-in{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
-    .footer-links{display:flex;gap:20px;flex-wrap:wrap}
-    .footer a:hover{color:white}
-    @media(max-width:900px){.hero-grid{grid-template-columns:1fr;gap:28px;padding-top:65px}.hero-photo{max-width:550px;aspect-ratio:4/3}.story-grid{grid-template-columns:1fr}.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.links{gap:14px}}
-    @media(max-width:650px){.container{width:min(calc(100% - 30px),var(--max))}.nav-in{min-height:69px}.brand small{font-size:.65rem}.nav .links{display:none;position:absolute;top:69px;left:0;right:0;background:#0a1120;padding:18px 20px;border-bottom:1px solid var(--stroke);flex-direction:column;align-items:stretch;gap:15px}.nav .links.open{display:flex}.menu-toggle{display:inline-flex}.hero-grid{padding:48px 0 56px;min-height:0}h1{font-size:clamp(3.4rem,14vw,5.4rem)}.hero-photo{aspect-ratio:4/3}.section{padding:66px 0}.story-panel,.quote-panel{padding:25px}.timeline,.economics-grid,.ad-grid{grid-template-columns:1fr}.feature-card{min-height:0}.strip-in{gap:12px}.strip span{display:none}.hero-actions .btn{width:100%}}
-    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
-
-    /* Two-way navigation: Real For Life ↔ Launch a Campaign */
-    .nav .links{gap:17px;font-size:.82rem}
-    .nav .links .nav-launch{display:inline-flex;align-items:center;justify-content:center;border-radius:10px;background:#c4ff65;color:#09151e;font-weight:850;line-height:1.2;padding:11px 14px;white-space:nowrap}
-    .nav .links .nav-launch:hover{background:#daff9e;color:#081423}
-    html{scroll-padding-top:88px}
-    @media(max-width:1190px){
-      .nav .links{display:none;position:absolute;top:100%;left:0;right:0;z-index:40;background:#0a1120;padding:19px 22px;border-bottom:1px solid var(--stroke);flex-direction:column;align-items:stretch;gap:16px}
-      .nav .links.open{display:flex}
-      .menu-toggle{display:inline-flex}
-    }
-    @media(max-width:650px){.nav .links{top:100%}.nav .links .nav-launch{align-self:flex-start}}
-  </style>
-  <link rel="canonical" href="https://iconx.io/">
-  <link rel="stylesheet" href="/assets/campus-reach.css">
-  <!-- Nextdoor Pixel Code -->
-  <script type='text/javascript'>
-    !function(e,n){var t,p;e.ndp||((t=e.ndp=function(){
-    t.handleRequest?t.handleRequest.apply(t,arguments):t.queue.push(arguments)
-    }).queue=[],t.v=1,(p=n.createElement(e="script")).async=!0,
-    p.src="https://ads.nextdoor.com/public/pixel/ndp.js?id=30385738-a5b3-4a07-8ad5-40ffe59e7d29",
-    (n=n.getElementsByTagName(e)[0]).parentNode.insertBefore(p,n))
-    }(window,document);
-
-    ndp('init','30385738-a5b3-4a07-8ad5-40ffe59e7d29', {});
-    ndp('track','PAGE_VIEW');
-  </script>
-  <!-- End Nextdoor Pixel Code -->
+/* V2 responsive alignment and accessibility refinement */
+.container{width:min(1220px,calc(100% - clamp(44px,9vw,200px)));margin-inline:auto}
+.hero{min-height:695px}
+.hero>.container:not(.hero-bottom){padding-top:92px;padding-bottom:114px}
+.hero-copy{width:100%;max-width:780px;min-width:0}
+.hero h1{font-size:clamp(54px,6.85vw,105px);letter-spacing:-.07em;line-height:.99;max-width:780px;overflow-wrap:normal}
+.hero .desc{font-size:16px;line-height:1.72;max-width:570px}
+.section-heading{align-items:flex-end}
+.section-heading h2{font-size:clamp(38px,4.6vw,69px);letter-spacing:-.065em;overflow-wrap:normal}
+.section-heading p{max-width:310px}
+.project-grid > *, .project.featured > *, .project-text,.genz-copy{min-width:0}
+.project h3{font-size:clamp(28px,2.75vw,42px);line-height:1.11;letter-spacing:-.055em;overflow-wrap:break-word}
+.project.featured .project-text{padding:clamp(28px,3.5vw,48px)}
+.project p{font-size:14px;line-height:1.75;max-width:100%;overflow-wrap:break-word}
+.proj-link{font-size:13px;line-height:1.5;display:inline-flex;align-items:center;gap:12px;flex-wrap:wrap;max-width:100%;white-space:normal;overflow-wrap:anywhere;padding:5px 0 9px}
+.proj-link > span{font-size:19px;line-height:1}
+.proj-meta{line-height:1.6;overflow-wrap:break-word}
+.btn,.nav-cta,.filter,.proj-link,.mobile-toggle{min-height:44px}
+a:focus-visible,button:focus-visible{outline:3px solid #4179ed;outline-offset:5px}
+@media(max-width:1100px){
+ .hero h1{font-size:clamp(58px,7.5vw,91px)}
+ .hero-copy{max-width:710px}
+ .project.featured{grid-template-columns:1fr 1fr}
+ .project.featured .project-text{padding:32px}
+}
+@media(max-width:920px){
+ .navlinks{gap:15px}
+ .navlinks a{font-size:11px}
+ .project.featured{display:flex;flex-direction:column}
+ .project.featured .project-visual{order:0;height:330px}
+ .project.featured .project-text{order:1;padding:36px}
+ .hero-copy{max-width:650px}
+ .hero h1{font-size:clamp(57px,8.5vw,78px)}
+}
+@media(max-width:740px){
+ .container{width:calc(100% - 44px)}
+ .topnote{height:auto;min-height:31px;padding:7px 12px;line-height:1.45;text-align:center}
+ .hero{min-height:650px}
+ .hero>.container:not(.hero-bottom){padding:76px 0 120px}
+ .hero h1{font-size:clamp(47px,10.5vw,74px);line-height:1.02;letter-spacing:-.065em;max-width:100%}
+ .hero .eyebrow{margin-bottom:27px;font-size:10px}
+ .hero .desc{font-size:14.5px;line-height:1.7;max-width:100%}
+ .hero-bottom{font-size:9px;flex-wrap:wrap;gap:7px;bottom:18px;line-height:1.6}
+ .section-heading h2{font-size:clamp(36px,8vw,48px);letter-spacing:-.06em}
+ .section-heading p{font-size:14px;max-width:560px}
+ .project-grid{grid-template-columns:minmax(0,1fr)}
+ .project.featured .project-visual{height:290px}
+ .project.featured .project-text,.project-text{padding:26px}
+ .project h3{font-size:clamp(30px,7.3vw,38px)}
+ .project p{font-size:14px;line-height:1.7}
+ .project .proj-link{font-size:13px}
+ .section{padding:76px 0}
+ .thesis h2{font-size:clamp(38px,9vw,51px)}
+ .contact h2{font-size:clamp(36px,8.6vw,54px)}
+ .hero-actions{gap:12px}
+ .btn{gap:14px}
+}
+@media(max-width:390px){
+ .container{width:calc(100% - 36px)}
+ .brand-info strong{font-size:19px}
+ .brand-info span{font-size:8px}
+ .hero h1{font-size:clamp(43px,11vw,49px)}
+ .hero>.container:not(.hero-bottom){padding-top:65px}
+ .project-visual{height:245px}
+ .project.featured .project-visual{height:260px}
+ .project-text,.project.featured .project-text{padding:23px}
+ .sample-stamp{font-size:10px;left:18px;top:18px;padding:9px}
+ .sample-overlay{left:18px;right:18px;bottom:18px}
+ .sample-overlay strong{font-size:21px}
+}
+</style>
 </head>
 <body>
-  <noscript>
-    <img height="1" width="1" style="display:none"
-       src="https://flask.nextdoor.com/pixel?pid=30385738-a5b3-4a07-8ad5-40ffe59e7d29&ev=PAGE_VIEW&noscript=1" alt="" />
-  </noscript>
-<a class="skip" href="#main">Skip to content</a>
-<header class="nav"><div class="container nav-in">
-  <a class="brand" href="/" aria-label="Return to Iconx.io home">
-    <img src="https://static.wixstatic.com/media/acbdc3_0605cc00ba7243b480131256feb146c8~mv2.png" alt="">
-    <span><strong>Iconx.io</strong><small>A registered GFT Rewards Agency</small></span>
-  </a>
-  <nav class="links" id="page-nav" aria-label="Page navigation">
-    <a href="#story">The Idea</a><a href="#four-year-effect">Four Year Effect</a><a href="#economics">The Economics</a><a href="#campus-reach">Campus Reach</a><a href="#creative">The Brand Bot Wars</a><a class="nav-launch" href="/launch-a-campaign/">Launch a Campaign ↗</a>
-  </nav>
-  <button class="menu-toggle" aria-label="Toggle menu" aria-controls="page-nav" aria-expanded="false" type="button" id="menu">☰</button>
+<div class="topnote">Iconx.io / Future-focused incubator / Unpublished concept</div>
+<header class="site-header"><div class="container nav">
+  <a href="#home" class="brand" aria-label="Iconx home"><img src="assets/iconx-logo.png" alt="Iconx logo"><span class="brand-info"><strong>Iconx.io</strong><span>AI × WEB3 incubator</span></span></a>
+  <nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#home">Home</a><a href="/ventures/">Our ventures</a><a href="#technology">Technology</a><a href="#thesis">Our thesis</a><a href="#contact">Contact</a></nav>
+  <a class="nav-cta" href="mailto:jhudson@iconx.io?subject=Iconx%20Incubator%20Inquiry">Let's build together <span aria-hidden="true">↗</span></a>
+  <button class="mobile-toggle" id="menuBtn" aria-label="Toggle menu" aria-expanded="false" aria-controls="navlinks">☰</button>
 </div></header>
-<main id="main">
-  <section class="hero" aria-labelledby="hero-heading"><div class="container hero-grid">
-    <div>
-      <div class="eyebrow">Iconx.io × Campus brand relationships</div>
-      <h1 id="hero-heading">REAL<br><span class="gradient">FOR LIFE.</span></h1>
-      <p class="lead"><strong>Four years on campus. A lifetime with your brand.</strong></p>
-      <p class="body-copy">The world is becoming increasingly artificial. College is still very real. Meet the people behind the impressions through memorable product experiences, campus communities, and opportunities to engage again and again.</p>
-      <div class="hero-actions">
-        <a class="btn lime" href="#four-year-effect">Discover the Four Year Effect <span aria-hidden="true">↗</span></a>
-        <a class="btn outline" href="/launch-a-campaign/">Launch a Campaign</a>
-      </div>
-    </div>
-    <div class="hero-photo">
-      <img src="/assets/campus-can.jpg" alt="Student holding a beverage sample at a campus activation">
-      <div class="hero-overlay"><b>Real people. Real experiences.</b><span>Product discovery becomes part of the moment.</span></div>
-    </div>
-  </div></section>
-  <!-- Campus network footprint: 86 campuses documented in Dec 10 listings + SMU addition -->
-  <section id="campus-reach" aria-labelledby="campus-reach-heading">
-    <div class="container">
-      <div class="reach-header">
-        <div class="reach-header-copy">
-          <div class="eyebrow">University + chapter distribution</div>
-          <h2 id="campus-reach-heading">Our current <em>campus reach.</em></h2>
-          <p>Real people, real communities and a national network of campus chapters. Explore the places where brands can build meaningful student relationships through sampling and activation.</p>
-        </div>
-        <div class="reach-source"><i aria-hidden="true"></i>Network snapshot · December 10, 2026 + 2 additions</div>
-      </div>
-
-      <div class="reach-stats" aria-label="Campus network figures">
-        <div class="reach-stat"><b>87</b><span>Campuses mapped</span></div>
-        <div class="reach-stat"><b>119</b><span>Chapter listings</span></div>
-        <div class="reach-stat"><b>66</b><span>Campuses with active subscriptions</span></div>
-        <div class="reach-stat"><b>89</b><span>Active chapter subscriptions</span></div>
-      </div>
-
-      <div class="reach-stage">
-        <div class="reach-toolbar">
-          <div class="reach-filters" aria-label="Campus display filters">
-            <button type="button" class="reach-filter" data-filter="all" aria-pressed="true">All campuses · 87</button>
-            <button type="button" class="reach-filter" data-filter="active" aria-pressed="false">Active subscriptions · 66</button>
-            <button type="button" class="reach-filter" data-filter="added" aria-pressed="false">Kappa Sigma additions · 2</button>
-          </div>
-          <label class="reach-search">
-            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg>
-            <input id="reach-search" type="search" placeholder="Find a university" aria-label="Find a university or fraternity">
-          </label>
-        </div>
-
-        <div class="reach-grid">
-          <div class="reach-map-column">
-            <div class="reach-map-viewport" tabindex="0" aria-label="Interactive campus network map. Scroll horizontally on small screens.">
-              <div class="reach-map-stage">
-                <svg id="reach-svg" class="reach-map-svg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 585" aria-label="Interactive map of campus network locations" role="group">
-                  <image href="/assets/us-campus-map.svg" x="0" y="0" width="980" height="585" preserveAspectRatio="none"/>
-                  <g id="reach-pins" aria-label="Campus pins"></g>
-                </svg>
-                <div class="reach-map-label"><span class="reach-pulse"></span><span id="reach-visible-count">87 campuses shown</span></div>
-                <div class="reach-map-tooltip" id="reach-tooltip" aria-hidden="true"></div>
-              </div>
-            </div>
-            <div class="reach-zoom" aria-label="Map zoom controls">
-              <button type="button" id="reach-zoom-in" aria-label="Zoom in">+</button>
-              <button type="button" id="reach-zoom-out" aria-label="Zoom out">−</button>
-              <button type="button" id="reach-zoom-reset" aria-label="Reset map view" title="Reset zoom" style="font-size:.79rem">↺</button>
-            </div>
-          </div>
-          <aside class="reach-aside" id="reach-details" aria-live="polite">
-            <div class="reach-aside-kicker">Campus network / Selected</div>
-            <h3>University of Arizona</h3>
-            <p>Select a numbered marker or search for a campus to explore its chapter listings.</p>
-          </aside>
-        </div>
-
-        <div class="reach-foot">
-          <div class="reach-legend">
-            <span><i>1</i> Numbered campus marker = listed chapter count</span>
-            <span><i class="new">1</i> Highlighted = Kappa Sigma addition</span>
-          </div>
-          <small>Campus and chapter figures are based on the supplied December 10, 2026 network report, plus Kappa Sigma at the University of Arizona and SMU. The two additions are not counted as verified active subscriptions. Campus coordinates are approximate, not individual chapter addresses; one listed campus is in Ottawa, Canada.</small>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <div class="strip"><div class="container strip-in">REAL PEOPLE <span>✳</span> REAL EXPERIENCES <span>✳</span> REAL FOR LIFE</div></div>
-  <section id="story" class="section"><div class="container">
-    <div class="section-head"><div class="eyebrow">The Human Advantage</div><h2>Technology can measure the moment. <span class="gradient">People make it matter.</span></h2><p>AI can generate images. Algorithms can deliver impressions. But the moments that shape campus life happen between real people.</p></div>
-    <div class="story-grid">
-      <div class="story-panel">
-        <p>First roommates. First tailgates. Chapter meetings, apartments, road trips and graduation nights. These are the experiences students share and remember.</p>
-        <p>A brand can be introduced during freshman orientation, return at a sophomore gathering, show up in a junior-year apartment, and take part in senior-year traditions.</p>
-        <p><strong>What begins as a sample can become a habit. What becomes a habit can become a preference. And a preference can grow into a lasting relationship.</strong></p>
-        <p>Iconx.io brings real-world activations together with permission-based follow-up and measurement, helping brands invest in relationships instead of isolated impressions.</p>
-      </div>
-      <aside class="quote-panel" aria-label="Campaign promise"><div class="quotation">“You have four years to become part of the rest of their lives.”</div><div class="mini">MAKE EVERY ONE COUNT.</div></aside>
-    </div>
-  </div></section>
-  <section id="four-year-effect" class="section alt"><div class="container">
-    <div class="section-head"><div class="eyebrow">The Four Year Effect</div><h2>Acquire early. Engage often. <span class="gradient">Grow together.</span></h2><p>A campus relationship isn't a single activation. Each academic year opens another opportunity to earn familiarity, preference and advocacy.</p></div>
-    <div class="timeline">
-      <article class="feature-card"><div class="number">01 / Freshman</div><h3>Discover</h3><p>Introduce the brand in a student's first wave of independent choices.</p></article>
-      <article class="feature-card"><div class="number">02 / Sophomore</div><h3>Repeat</h3><p>Show up as friendships, traditions and routines take shape.</p></article>
-      <article class="feature-card"><div class="number">03 / Junior</div><h3>Convert</h3><p>Connect repeated trial with everyday purchasing behavior.</p></article>
-      <article class="feature-card"><div class="number">04 / Senior</div><h3>Advocate</h3><p>Give students new reasons to share and choose the brand.</p></article>
-      <article class="feature-card"><div class="number">05 / Postgraduate</div><h3>Continue</h3><p>Build on earned familiarity as alumni enter work and home life.</p></article>
-      <article class="feature-card"><div class="number">06 / Alumni</div><h3>Reconnect</h3><p>Participate in traditions, reunions and lasting memories.</p></article>
-    </div>
-  </div></section>
-  <section id="economics" class="section"><div class="container">
-    <div class="section-head"><div class="eyebrow">Beyond cost per sample</div><h2>Stop measuring just a moment. <span class="gradient">Measure the relationship.</span></h2><p>Acquisition cost matters. So do frequency, repeat trials, conversion, retention, lifetime value and advocacy.</p></div>
-    <div class="economics-grid">
-      <article class="stat-card"><h3>Illustrative engagement opportunities</h3><div class="stat-big">36</div><p>Four academic years × nine active months × one brand activation per month.</p></article>
-      <article class="stat-card"><h3>Rethink the value of your audience</h3><div class="stat-question">What would you pay to put your brand in front of your target audience <strong>36 times?</strong></div><p class="stat-manifesto">This isn't a quarterly budget rounding error. <strong>It's a complete overhaul of CPA and Brand ARPU.</strong></p></article>
-    </div>
-  </div></section>
-  <section id="creative" class="section alt"><div class="container">
-    <div class="section-head"><div class="eyebrow">Campaign Creative</div><h2>The Brand <span class="gradient">Bot Wars.</span></h2><p>Some impressions last seconds. Others stay with you. Creative territories for campaigns built around genuine student experiences.</p></div>
-    <div class="ad-grid">
-      <article class="ad"><small>01 / The Bot</small><h3>A bot will never remember its first tailgate.</h3><p>A student might remember yours for the rest of their life.</p></article>
-      <article class="ad"><small>02 / The Impression</small><h3>Some impressions last three seconds. Others last forty years.</h3><p>Become part of the experiences they'll remember.</p></article>
-      <article class="ad"><small>03 / The Social Network</small><h3>The original social network had a front porch.</h3><p>Before likes and shares, there were friends, roommates and traditions.</p></article>
-      <article class="ad"><small>04 / Graduation</small><h3>Your relationship shouldn't graduate when they do.</h3><p>Give people reasons to choose the brand in their next chapter.</p></article>
-    </div>
-  </div></section>
-  <section class="section"><div class="container"><div class="mantra">
-    <div class="eyebrow">Iconx.io × Sampling for Good × GFT Rewards</div>
-    <h2>REAL <span class="gradient">FOR LIFE.</span></h2>
-    <p>Sampling creates the introduction. Rewards encourage repetition. Measurement helps prove performance. Real relationships create the opportunity for enduring brand preference.</p>
-    <a class="btn lime" href="/launch-a-campaign/">Launch a Campaign <span aria-hidden="true">↗</span></a>
-    <p class="fineprint" style="margin-top:24px;margin-bottom:0">Real For Life and the Four Year Effect are campaign concepts. Trademark status has not been verified.</p>
-  </div></div></section>
+<main>
+<section class="hero" id="home" aria-labelledby="hero-heading">
+  <div class="hero-grid-back" aria-hidden="true"></div><div class="hero-orbit" aria-hidden="true"></div><div class="hero-core" aria-hidden="true"></div><div class="hero-streak" aria-hidden="true"></div>
+  <div class="container"><div class="hero-copy">
+    <div class="eyebrow"><span class="bullet"></span> A NEW KIND OF INCUBATOR / 2026</div>
+    <h1 id="hero-heading">We incubate<br>what's <em>next.</em></h1>
+    <p class="desc">Iconx.io is a next-generation incubator focused on blockchain-powered AI projects. We connect ambitious ideas with practical technology to create new experiences across commerce, health, loyalty, and everyday life.</p>
+    <div class="hero-actions"><a class="btn btn-green" href="/ventures/">Explore the ventures <span class="arrow">↗</span></a><a class="btn btn-line" href="#thesis">Our approach <span class="arrow">→</span></a></div>
+  </div></div>
+  <div class="container hero-bottom"><div class="index"><i></i>From concept to real-world experiences</div><div>Scroll to explore ↓</div></div>
+</section>
+<div class="marquee" aria-label="Key technologies"><div class="marquee-track" aria-hidden="true"><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b><span>BLOCKCHAIN INFRASTRUCTURE</span><b>✳</b><span>HUMAN-CENTERED EXPERIENCES</span><b>✳</b><span>INTELLIGENT COMMERCE</span><b>✳</b><span>ARTIFICIAL INTELLIGENCE</span><b>✳</b><span>BLOCKCHAIN INFRASTRUCTURE</span><b>✳</b><span>HUMAN-CENTERED EXPERIENCES</span><b>✳</b><span>INTELLIGENT COMMERCE</span><b>✳</b></div></div>
+<section class="section portfolio" id="ventures">
+<div class="container">
+  <div class="section-heading reveal"><div><div class="eyebrow"><span class="bullet"></span>01 / OUR PORTFOLIO</div><h2>Ideas with somewhere<br>to <em style="font-style:normal;color:#59794a">go.</em></h2></div><p>Different industries. Shared conviction: the most important technologies are the ones people actually use.</p></div>
+  <div class="filters reveal" role="group" aria-label="Filter ventures"><button class="filter" data-filter="all" aria-pressed="true">All projects</button><button class="filter" data-filter="consumer" aria-pressed="false">Consumer</button><button class="filter" data-filter="health" aria-pressed="false">Health + Wellness</button><button class="filter" data-filter="commerce" aria-pressed="false">Retail Technology</button></div>
+  <div class="project-grid">
+    <article class="project featured reveal" data-category="consumer">
+      <div class="project-visual photo-board"><img class="photo" src="assets/campus-sampling.webp" alt="Real-world consumer sampling at a university campus"><span class="sample-stamp">PRODUCTS × PEOPLE × PURPOSE</span><div class="sample-overlay"><div><span>Campus + community activation</span><br><strong>Discovery, in real life.</strong></div><div class="sample-qr" aria-label="QR sampling concept">SCAN<br>+ SAMPLE</div></div></div>
+      <div class="project-text"><div class="proj-top"><span class="proj-number">VENTURE 001</span><span class="proj-tag">Sampling · One4One</span></div><h3>Sampling<br>for Good<span style="color:#89ac61">.</span></h3><p>Sampling that means something. An AI-assisted model connecting brands with campuses, communities, and real-world events—turning product discovery into measurable engagement and opportunities for charitable impact.</p><a class="proj-link" href="/samplingforgood" target="_blank" rel="noopener noreferrer" aria-label="Explore the Sampling for Good project on Iconx.io (opens in new tab)">Explore the sampling project <span aria-hidden="true">↗</span></a><div class="proj-meta">Sample AI / One4One / Real-world engagement</div></div>
+    </article>
+    <article class="project reveal" data-category="health">
+      <div class="project-visual medical-visual"><span class="med-top">REWIND <span>× LEGACY</span></span><div class="med-device"><small>YOUR WELLNESS, REIMAGINED</small><h4>What would you<br>like to optimize?</h4><div class="med-options"><span>Longevity</span><span>Recovery</span><span>Focus</span><span>Energy</span></div><div class="med-pill">Clinician review →</div></div></div>
+      <div class="project-text"><div class="proj-top"><span class="proj-number">VENTURE 002</span><span class="proj-tag">Health · AI</span></div><h3>Rewind × Legacy<br>Performance Sciences</h3><p>A more intelligent way to explore wellness. A guided experience pairs personal goals with educational treatment pathways and a clinician-review step, simplifying discovery before checkout.</p><a class="proj-link" href="/rewind/" target="_blank" rel="noopener noreferrer">Explore the collaboration <span aria-hidden="true">↗</span></a><div class="proj-meta">Illustrative interface concept · Medical decisions require clinicians</div></div>
+    </article>
+    <article class="project reveal" data-category="commerce">
+      <div class="project-visual pos-visual"><div class="pos-orbit"></div><div class="pos-card"><strong>✓ Reward verified</strong><span>POINT OF SALE / MOBILE FIRST</span></div><div class="phone"><h4>InstaRedeem</h4><small>RETAIL REWARDS</small><div class="pos-field">Shopper phone or QR</div><div class="pos-field">Eligible reward found ✓</div><div class="pos-btn">REDEEM</div><div class="pos-ok">✓ Confirmation recorded</div></div></div>
+      <div class="project-text"><div class="proj-top"><span class="proj-number">VENTURE 003</span><span class="proj-tag">Commerce · POS</span></div><h3>InstaRedeem<br>POS</h3><p>Scan. Verify. Redeem. A streamlined, mobile-first redemption experience for store associates that bridges digital rewards and in-store shopping—and helps turn sampling into return visits.</p><a class="proj-link" href="/instaredeem/" target="_blank" rel="noopener noreferrer">Explore InstaRedeem POS <span aria-hidden="true">↗</span></a><div class="proj-meta">Illustrative interface concept · Retail checkout activation</div></div>
+    </article>
+  </div>
+</div></section>
+<section class="section platform" id="technology"><div class="container">
+  <div class="section-heading reveal"><div><div class="eyebrow"><span class="bullet"></span>02 / TECHNOLOGY MINDSET</div><h2>Built at the intersection<br>of <span style="color:var(--mint)">intelligence + trust.</span></h2></div><p>We believe AI improves the experience, while verifiable digital infrastructure strengthens the foundation.</p></div>
+  <div class="platform-grid">
+    <div class="pillar reveal"><div class="ordinal">01 / THINK</div><div class="pillar-icon">✳</div><h3>Applied AI</h3><p>Useful intelligence, from guided discovery and personalization to smarter workflows and human-in-the-loop decisions.</p></div>
+    <div class="pillar reveal"><div class="ordinal">02 / VERIFY</div><div class="pillar-icon">⌘</div><h3>Blockchain + Web3</h3><p>Explore verifiable participation, digital rewards, token-enabled experiences, and programmable coordination.</p></div>
+    <div class="pillar reveal"><div class="ordinal">03 / ACTIVATE</div><div class="pillar-icon">↗</div><h3>Real-world utility</h3><p>Move beyond prototypes to elegant experiences that work across mobile devices, stores, communities, and businesses.</p></div>
+  </div>
+</div></section>
+<section class="thesis" id="thesis"><div class="container thesis-inner"><div class="eyebrow"><span class="bullet" style="background:#192a12;box-shadow:none"></span>03 / THE ICONX THESIS</div><div><h2>Technology should feel<br>like <strong>possibility.</strong></h2><p>We're not building technology just to talk about it. We incubate ideas where <strong>AI, blockchain, design, and real commercial needs</strong> can come together. Each venture starts with the same question: What becomes possible when the experience finally catches up with the technology?</p></div></div></section>
+<section class="contact" id="contact"><div class="container"><div class="contact-panel reveal"><div><div class="eyebrow"><span class="bullet"></span>04 / BUILD WITH US</div><h2>Have a big idea?<br><span>Let's make it real.</span></h2></div><a class="btn btn-green" href="mailto:jhudson@iconx.io?subject=Build%20with%20Iconx%20Incubator">Start a conversation <span class="arrow">↗</span></a></div></div></section>
 </main>
-<footer class="footer"><div class="container footer-in"><span>© <span id="year">2026</span> Iconx.io. Real people. Real experiences.</span><div class="footer-links"><a href="/">Real For Life</a><a href="/launch-a-campaign/">Launch a Campaign</a><a href="/launch-a-campaign/#sampling">Sampling</a><a href="/rules/">Rules</a><a href="/terms/">Terms</a><a href="/privacy/">Privacy</a></div></div></footer>
+<footer><div class="container foot-row"><a class="smallbrand" href="#home"><img src="assets/iconx-logo.png" alt="Iconx mark"> Iconx.io <span style="color:#7d8999;font-weight:400"> / AI × Web3 incubator</span></a><div><p>© <span id="year">2026</span> Iconx.io. Concept preview. Not the production website.</p><p>Project graphics are illustrative designs, not verified product screenshots.</p></div></div></footer>
 <script>
+(function(){
+  var menu=document.getElementById('menuBtn'),nav=document.getElementById('navlinks');
+  menu.addEventListener('click',function(){var open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
+  nav.querySelectorAll('a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'})});
+  document.querySelectorAll('.filter').forEach(function(button){button.addEventListener('click',function(){var v=button.getAttribute('data-filter');document.querySelectorAll('.filter').forEach(function(b){b.setAttribute('aria-pressed',String(b===button))});document.querySelectorAll('.project').forEach(function(p){p.hidden=(v!=='all'&&p.getAttribute('data-category')!==v)})})});
   document.getElementById('year').textContent=new Date().getFullYear();
-  const menu=document.getElementById('menu');const links=document.getElementById('page-nav');
-  menu.addEventListener('click',()=>{let open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
-  links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false')}));
+  if('IntersectionObserver' in window){var observer=new IntersectionObserver(function(entries){entries.forEach(function(e){if(e.isIntersecting){e.target.classList.add('visible');observer.unobserve(e.target)}})},{threshold:.05});document.querySelectorAll('.reveal').forEach(function(e){observer.observe(e)})}else{document.querySelectorAll('.reveal').forEach(function(e){e.classList.add('visible')})}
+})();
 </script>
-<script defer src="/assets/campus-reach-data.js"></script>
-<script defer src="/assets/campus-reach.js"></script>
 </body>
 </html>

@@ -17,9 +17,54 @@
       "source": "/ambassador/",
       "destination": "https://sampling-for-good-marketplace.vercel.app/",
       "permanent": true
+    },
+    {
+      "source": "/rewind",
+      "destination": "/rewind/",
+      "permanent": false
+    },
+    {
+      "source": "/instaredeem",
+      "destination": "/instaredeem/",
+      "permanent": false
+    },
+    {
+      "source": "/collectibles",
+      "destination": "https://iconx-collectibles.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/collectibles/",
+      "destination": "https://iconx-collectibles.vercel.app/",
+      "permanent": false
+    },
+    {
+      "source": "/collectibles/:path*",
+      "destination": "https://iconx-collectibles.vercel.app/:path*",
+      "permanent": false
     }
   ],
   "rewrites": [
+    {
+      "source": "/ventures",
+      "destination": "/ventures/index.html"
+    },
+    {
+      "source": "/rewind/",
+      "destination": "https://rewind-medical-clinics.vercel.app/"
+    },
+    {
+      "source": "/rewind/:path*",
+      "destination": "https://rewind-medical-clinics.vercel.app/:path*"
+    },
+    {
+      "source": "/instaredeem/",
+      "destination": "https://instaredeem-pos.vercel.app/"
+    },
+    {
+      "source": "/instaredeem/:path*",
+      "destination": "https://instaredeem-pos.vercel.app/:path*"
+    },
     {
       "source": "/kraftproducts",
       "destination": "/kraftproducts/index.html"

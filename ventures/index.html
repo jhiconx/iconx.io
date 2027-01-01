@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#090b10">
+  <meta name="description" content="Browse the projects and applications connected with the Iconx incubator.">
+  <title>Our Ventures | Iconx.io</title>
+  <link rel="icon" type="image/png" href="/assets/iconx-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#090b10;--surface:#11151c;--line:rgba(255,255,255,.16);--white:#f4f7f5;--muted:#a3adb9;--mint:#b7ff5c}
+    *{box-sizing:border-box}
+    body{background:radial-gradient(ellipse at 50% -15%,#263527 0%,transparent 58%),var(--bg);color:var(--white);margin:0;font:16px/1.55 'DM Sans',system-ui,sans-serif;min-height:100vh}
+    a{color:inherit;text-decoration:none}
+    header{border-bottom:1px solid var(--line)}
+    .bar{max-width:1190px;margin:auto;padding:18px 24px;display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .brand{display:flex;gap:13px;align-items:center;font-weight:800;letter-spacing:.01em}
+    .brand img{width:43px;height:43px;object-fit:contain}
+    .brand small{display:block;font-size:11px;color:var(--muted);font-weight:600}
+    .back{font-size:13px;font-weight:800;color:var(--mint)}
+    main{max-width:1190px;margin:0 auto;padding:clamp(50px,7vw,93px) 24px 90px}
+    .kicker{color:var(--mint);text-transform:uppercase;font-size:12px;letter-spacing:.2em;font-weight:800}
+    h1{font:750 clamp(42px,6.5vw,81px)/1.08 'Space Grotesk',sans-serif;letter-spacing:-.055em;margin:14px 0 15px}
+    .intro{color:var(--muted);font-size:17px;max-width:670px;margin:0 0 43px}
+    .ventures{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+    .venture{display:flex;flex-direction:column;align-items:flex-start;border:1px solid var(--line);background:linear-gradient(135deg,#171d24,#10151c);border-radius:20px;padding:29px;min-height:242px;transition:transform .2s,border-color .2s}
+    .venture:hover,.venture:focus-visible{transform:translateY(-3px);border-color:var(--mint);outline:none}
+    .vcnum{color:#a6b5a5;letter-spacing:.11em;font-weight:900;font-size:12px}
+    h2{font:750 clamp(20px,2.2vw,26px)/1.2 'Space Grotesk',sans-serif;letter-spacing:-.04em;margin:29px 0 8px}
+    .venture p{font-size:14px;color:var(--muted);margin:0 0 26px}
+    .open{margin-top:auto;color:var(--mint);font-size:13px;font-weight:800}
+    footer{border-top:1px solid var(--line);padding:24px;text-align:center;color:var(--muted);font-size:12px}
+    @media(max-width:950px){.ventures{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:600px){.ventures{grid-template-columns:1fr}.venture{min-height:190px}main{padding:55px 19px 70px}.bar{padding:15px 19px}.back{font-size:12px}h2{margin-top:20px}}
+    @media(prefers-reduced-motion:reduce){.venture{transition:none}}
+  </style>
+</head>
+<body>
+<header><div class="bar"><a class="brand" href="/"><img src="/assets/iconx-logo.png" alt=""><span>ICONX<small>Next-generation incubator</small></span></a><a class="back" href="/">← Incubator homepage</a></div></header>
+<main><div class="kicker">ICONX / PORTFOLIO</div><h1>Our ventures</h1><p class="intro">Explore the projects, programs and working application experiences connected with Iconx.</p>
+<div class="ventures"><a class="venture" href="/samplingforgood"><span class="vcnum">01</span><h2>Sampling for Good</h2><p>Product sampling and community activation</p><span class="open">Explore project <span aria-hidden="true">↗</span></span></a><a class="venture" href="/real-for-life/"><span class="vcnum">02</span><h2>Real For Life</h2><p>Campus engagement and long-term brand relationships</p><span class="open">Explore project <span aria-hidden="true">↗</span></span></a><a class="venture" href="/launch-a-campaign/"><span class="vcnum">03</span><h2>Launch a Campaign</h2><p>Retail activation, rewards and sampling</p><span class="open">Explore project <span aria-hidden="true">↗</span></span></a><a class="venture" href="/rewind/"><span class="vcnum">04</span><h2>Rewind Medical Clinics</h2><p>Guided wellness discovery PWA</p><span class="open">Explore project <span aria-hidden="true">↗</span></span></a><a class="venture" href="/collectibles"><span class="vcnum">05</span><h2>Iconx Collectibles</h2><p>AI-assisted collectibles analysis and provenance</p><span class="open">Explore project <span aria-hidden="true">↗</span></span></a><a class="venture" href="/instaredeem/"><span class="vcnum">06</span><h2>InstaRedeem POS</h2><p>In-store retail redemption prototype</p><span class="open">Explore project <span aria-hidden="true">↗</span></span></a></div></main>
+<footer>© Iconx.io · Each project links to its respective current experience.</footer>
+</body></html>
