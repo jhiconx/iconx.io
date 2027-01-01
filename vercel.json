@@ -42,6 +42,11 @@
       "source": "/collectibles/:path*",
       "destination": "https://iconx-collectibles.vercel.app/:path*",
       "permanent": false
+    },
+    {
+      "source": "/samplingforgood",
+      "destination": "/samplingforgood/",
+      "permanent": false
     }
   ],
   "rewrites": [
@@ -68,6 +73,10 @@
     {
       "source": "/kraftproducts",
       "destination": "/kraftproducts/index.html"
+    },
+    {
+      "source": "/samplingforgood/",
+      "destination": "https://sampling-for-good-marketplace.vercel.app/"
     },
     {
       "source": "/samplingforgood",
