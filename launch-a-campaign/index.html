@@ -145,8 +145,23 @@
     .chili-wordmark{width:min(82%,340px);height:auto;object-fit:contain;filter:drop-shadow(0 18px 38px rgba(0,0,0,.48))}
     .chili-fallback{position:relative;width:min(72%,270px);aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:linear-gradient(135deg,#d2382d,#ff3b30 54%,#10c8ff);font-weight:1000;font-size:4.4rem;color:white;box-shadow:0 24px 70px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.24)}
     .chili-caption{position:relative;margin-top:4px;color:#e9f7ff;font-weight:900;letter-spacing:.02em}
-    .retail-power-of-local{margin-top:32px;padding:clamp(16px,3vw,32px);display:flex;justify-content:center;align-items:center}
-    .retail-power-of-local .local-grocery-art{display:block;width:min(100%,960px);height:auto;object-fit:contain;border-radius:18px;border:1px solid rgba(255,255,255,.22);box-shadow:0 24px 70px rgba(0,0,0,.28);background:#fff}
+    /* The Power of Local: replace the old three-image gallery and inline infographic with one accessible viewer. */
+    .power-local-trigger{display:flex;flex-direction:column;align-items:flex-start;gap:10px;width:100%;min-height:164px;padding:26px 28px;text-align:left;color:var(--text);font:inherit;cursor:pointer;transition:transform .2s,border-color .2s,box-shadow .2s}
+    .power-local-trigger:hover{transform:translateY(-2px);border-color:var(--cyan);box-shadow:0 22px 65px rgba(0,128,255,.12)}
+    .power-local-trigger:focus-visible,.power-local-close:focus-visible{outline:3px solid var(--cyan);outline-offset:4px}
+    .power-local-trigger-label{font-size:.74rem;letter-spacing:.15em;text-transform:uppercase;color:#8ddfff;font-weight:800}
+    .power-local-trigger-title{display:flex;align-items:center;justify-content:space-between;gap:12px;width:100%;font-size:clamp(1.5rem,2.6vw,2.3rem);line-height:1.1;letter-spacing:-.045em;font-weight:900}
+    .power-local-trigger-title span{color:var(--cyan);font-size:1.3em}
+    .power-local-trigger-action{color:#d4e4f7;font-size:.89rem}
+    .power-local-modal{position:fixed;inset:0;z-index:120;display:none;align-items:center;justify-content:center;padding:clamp(12px,3vw,26px);background:rgba(1,4,12,.88);backdrop-filter:blur(13px)}
+    .power-local-modal.open{display:flex}
+    .power-local-viewer{position:relative;display:flex;align-items:center;justify-content:center;max-width:min(100%,1100px);max-height:calc(100dvh - 24px);background:#fff;border-radius:18px;overflow:auto;box-shadow:0 35px 100px rgba(0,0,0,.62)}
+    .power-local-viewer img{display:block;width:auto;max-width:100%;height:auto;max-height:calc(100dvh - 34px);object-fit:contain}
+    .power-local-dialog-title{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+    .power-local-close{position:absolute;top:clamp(8px,1.5vw,16px);right:clamp(8px,1.5vw,16px);z-index:2;display:grid;place-items:center;width:44px;height:44px;border:1px solid rgba(255,255,255,.22);border-radius:50%;background:#111827;color:#fff;font:700 28px/1 Inter,system-ui,sans-serif;cursor:pointer;box-shadow:0 4px 18px rgba(0,0,0,.3)}
+    .power-local-close:hover{background:#283d59}
+    @media(max-width:650px){.power-local-trigger{min-height:144px;padding:24px}.power-local-modal{padding:10px}.power-local-viewer{border-radius:12px}.power-local-viewer img{max-height:calc(100dvh - 24px)}.power-local-close{top:8px;right:8px;width:38px;height:38px;font-size:25px}}
+    @media(prefers-reduced-motion:reduce){.power-local-trigger{transition:none}}
     .genz-copy h2{font-size:clamp(2.25rem,4.8vw,4rem);line-height:1.02;letter-spacing:-.05em;margin:10px 0 18px}
     .genz-copy p{color:var(--muted);font-size:1.02rem}
     .genz-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:24px 0}
@@ -538,22 +553,11 @@
             <li>Brands trying to crack a specific region or pilot for a national rollout.</li>
           </ul>
         </div>
-        <div class="campaign-strip">
-          <div class="campaign-tile">
-            <img src="/assets/big-k-poster.png" alt="Big K QR code store activation poster" />
-          </div>
-          <div class="campaign-tile">
-            <img src="/assets/high-noon-poster.png" alt="High Noon retail promotional poster" />
-          </div>
-          <div class="campaign-tile">
-            <img src="/assets/offer-unlock.png" alt="Reward redemption screen" />
-          </div>
-        </div>
-      </div>
-    </div>
-    <div class="wrap">
-      <div class="retail-power-of-local glass">
-        <img class="local-grocery-art" src="/assets/power-of-local-grocery.png" alt="The Battle for the US Grocery Market: The Power of Local" loading="lazy" />
+        <button class="power-local-trigger glass" id="powerLocalOpen" type="button" aria-haspopup="dialog" aria-controls="powerLocalModal">
+          <span class="power-local-trigger-label">Retail market insight</span>
+          <span class="power-local-trigger-title">The Power of Local <span aria-hidden="true">↗</span></span>
+          <span class="power-local-trigger-action">View the grocery market infographic</span>
+        </button>
       </div>
     </div>
   </section>
@@ -721,6 +725,14 @@
   </section>
 </main>
 
+<div class="power-local-modal" id="powerLocalModal" role="dialog" aria-modal="true" aria-hidden="true" aria-labelledby="powerLocalTitle">
+  <div class="power-local-viewer">
+    <h2 class="power-local-dialog-title" id="powerLocalTitle">The Power of Local</h2>
+    <button class="power-local-close" id="powerLocalClose" type="button" aria-label="Close The Power of Local infographic">×</button>
+    <img src="/assets/power-of-local-grocery.png" alt="The Power of Local infographic comparing grocery market share of independent and local grocers with major chains" loading="lazy" />
+  </div>
+</div>
+
 <div class="contact-modal" id="contactModal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contactTitle">
   <div class="contact-shell">
     <div class="contact-top">
@@ -802,6 +814,33 @@
 <script>
 document.getElementById('year').textContent = new Date().getFullYear();
 document.querySelectorAll('#navlinks a').forEach(a => a.addEventListener('click', () => document.getElementById('navlinks').classList.remove('open')));
+
+// On-page market-share infographic viewer (independent of the contact dialog).
+const powerLocalModal = document.getElementById('powerLocalModal');
+const powerLocalOpen = document.getElementById('powerLocalOpen');
+const powerLocalClose = document.getElementById('powerLocalClose');
+let powerLocalReturnFocus = null;
+function openPowerLocal() {
+  powerLocalReturnFocus = powerLocalOpen;
+  powerLocalModal.classList.add('open');
+  powerLocalModal.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+  powerLocalClose.focus();
+}
+function closePowerLocal() {
+  powerLocalModal.classList.remove('open');
+  powerLocalModal.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  if (powerLocalReturnFocus && typeof powerLocalReturnFocus.focus === 'function') powerLocalReturnFocus.focus();
+}
+powerLocalOpen.addEventListener('click', openPowerLocal);
+powerLocalClose.addEventListener('click', closePowerLocal);
+powerLocalModal.addEventListener('click', event => { if (event.target === powerLocalModal) closePowerLocal(); });
+document.addEventListener('keydown', event => {
+  if (!powerLocalModal.classList.contains('open')) return;
+  if (event.key === 'Escape') { event.preventDefault(); closePowerLocal(); }
+  if (event.key === 'Tab') { event.preventDefault(); powerLocalClose.focus(); }
+});
 
 const modal = document.getElementById('contactModal');
 const closeButton = document.getElementById('contactClose');
