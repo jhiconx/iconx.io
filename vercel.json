@@ -47,6 +47,16 @@
       "source": "/samplingforgood",
       "destination": "/samplingforgood/",
       "permanent": false
+    },
+    {
+      "source": "/real-for-life",
+      "destination": "/launch-a-campaign/#real-for-life",
+      "permanent": true
+    },
+    {
+      "source": "/real-for-life/",
+      "destination": "/launch-a-campaign/#real-for-life",
+      "permanent": true
     }
   ],
   "rewrites": [
