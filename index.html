@@ -190,12 +190,12 @@ a:focus-visible,button:focus-visible{outline:3px solid #4179ed;outline-offset:5p
 @media(max-width:740px){
  .container{width:calc(100% - 44px)}
  .topnote{height:auto;min-height:31px;padding:7px 12px;line-height:1.45;text-align:center}
- .hero{min-height:650px}
- .hero>.container:not(.hero-bottom){padding:76px 0 120px}
+ .hero{min-height:0;display:block}
+ .hero>.container:not(.hero-bottom){padding:76px 0 45px}
  .hero h1{font-size:clamp(47px,10.5vw,74px);line-height:1.02;letter-spacing:-.065em;max-width:100%}
  .hero .eyebrow{margin-bottom:27px;font-size:10px}
  .hero .desc{font-size:14.5px;line-height:1.7;max-width:100%}
- .hero-bottom{font-size:9px;flex-wrap:wrap;gap:7px;bottom:18px;line-height:1.6}
+ .hero-bottom{font-size:9px;flex-wrap:wrap;gap:7px;position:relative;bottom:auto;left:auto;right:auto;padding:0 0 27px;line-height:1.6}
  .section-heading h2{font-size:clamp(36px,8vw,48px);letter-spacing:-.06em}
  .section-heading p{font-size:14px;max-width:560px}
  .project-grid{grid-template-columns:minmax(0,1fr)}
